@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AgroMaule · Pronóstico y calculadora</title>
 <link rel="icon" type="image/svg+xml" href="icono-brote.svg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header>
@@ -30,6 +30,8 @@
 
   <p id="estado" class="estado" role="status">Cargando…</p>
   <p id="ficha-comuna" class="nota"></p>
+
+  <section id="alertas" aria-live="polite"></section>
 
   <nav class="pestanas" role="tablist">
     <button type="button" role="tab" id="tab-monitor" aria-controls="panel-monitor" aria-selected="true">Pronóstico</button>
@@ -119,7 +121,8 @@
     </ul>
   </section>
 </main>
-<script src="app.js?v=3"></script>
-<script src="calculadora.js?v=3"></script>
+<script src="app.js?v=4"></script>
+<script src="alertas.js?v=4"></script>
+<script src="calculadora.js?v=4"></script>
 </body>
 </html>

@@ -59,3 +59,16 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .pasos { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; padding:0; list-style:none; }
 .pasos li { background:#fff; border:1px solid var(--borde); border-radius:10px; padding:14px; }
 .pasos strong { display:block; color:var(--verde); }
+
+.icono { width:1.25em; height:1.25em; vertical-align:-.25em; flex:none; }
+.alertas { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:10px; }
+.alerta { display:flex; gap:12px; background:#fff8e6; border:1px solid #d99a00; border-left-width:6px; border-radius:10px; padding:12px; }
+.alerta > .icono { width:34px; height:34px; color:#8a6100; }
+.alerta.grave { background:#fdeeec; border-color:#c0392b; } .alerta.grave > .icono { color:#a12622; }
+.alerta strong, .alerta span, .alerta small { display:block; }
+.alerta span { font-size:.85rem; } .alerta small { color:#526056; margin-top:4px; }
+.sin-alertas { background:#eef7f0; border:1px solid #2e8b57; border-radius:10px; padding:10px 12px; margin:0; font-size:.9rem; }
+.avisos { display:flex; gap:4px; margin-top:4px; }
+.aviso { color:#8a6100; font-size:1.05rem; } .aviso.grave { color:#a12622; }
+.oculto { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+summary { cursor:pointer; margin-top:8px; }

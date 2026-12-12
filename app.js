@@ -115,14 +115,12 @@ function pintar() {
   const res = d.time.map((_, i) => faena.evaluar(d, i, pronostico));
   $("criterio").textContent = faena.criterio;
   $("dias").innerHTML = res.map(([nivel, detalle], i) =>
-    `<button type="button" class="dia ${nivel}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small></button>`).join("");
+    `<button type="button" class="dia ${nivel}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small><span class="avisos">${iconosDia(pronostico, d.time[i])}</span></button>`).join("");
   pintarDetalle();
 
   const buenos = d.time.filter((_, i) => res[i][0] === "ok").map(fechaCorta);
   const alertas = [];
-  const heladas = d.time.filter((_, i) => d.temperature_2m_min[i] <= 2).map(fechaCorta);
   const calor = d.time.filter((_, i) => d.temperature_2m_max[i] >= 32).map(fechaCorta);
-  if (heladas.length) alertas.push("Riesgo de helada (mín ≤ 2 °C): " + heladas.join(", ") + ".");
   if (calor.length) alertas.push("Calor extremo (máx ≥ 32 °C): " + calor.join(", ") + ".");
   $("resumen").textContent =
     `${buenos.length} de 7 ${faena.favorable}${buenos.length ? ": " + buenos.join(", ") : ""}. ${alertas.join(" ")}`;
@@ -174,8 +172,8 @@ async function cargarClima() {
     longitude: c.longitud,
     timezone: "America/Santiago",
     current: "temperature_2m,relative_humidity_2m,wind_speed_10m,precipitation",
-    hourly: "temperature_2m,precipitation,precipitation_probability,wind_speed_10m",
-    daily: "temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max,et0_fao_evapotranspiration",
+    hourly: "temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cape",
+    daily: "temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max,et0_fao_evapotranspiration",
   });
 
   try {
