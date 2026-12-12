@@ -83,3 +83,14 @@ summary { cursor:pointer; margin-top:8px; }
 .aviso .icono { width:28px; height:28px; border-radius:6px; }
 .aviso.grave .icono { background:#fdeeec; box-shadow:0 0 0 2px #c0392b; }
 li .icono { width:22px; height:22px; }
+
+.dia.lejano { border-style:dashed; background:#fafbfa; }
+
+/* Fondo ilustrado del banner; el degradado oscuro a la izquierda mantiene legible el texto */
+header { position:relative; isolation:isolate; min-height:130px; }
+header::before { content:""; position:absolute; inset:0; z-index:-2; background:url(banner-agromaule-fondo.svg) right 25% / cover no-repeat; }
+header::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(14,42,30,.35), rgba(14,42,30,.1) 65%, transparent); }
+header h1, header p, header .volver { text-shadow:0 1px 3px rgba(0,0,0,.55); }
+.portada header { min-height:260px; }
+
+.lema { font-weight:700; }

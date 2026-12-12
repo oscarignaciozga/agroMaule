@@ -41,7 +41,7 @@ function calcularRiego(ha) {
   }
   const d = pronostico.daily;
   const suma = (lista) => lista.reduce((t, v) => t + (v || 0), 0);
-  const eto = suma(d.et0_fao_evapotranspiration), lluvia = suma(d.precipitation_sum);
+  const eto = suma(d.et0_fao_evapotranspiration.slice(0, 7)), lluvia = suma(d.precipitation_sum.slice(0, 7)); // el riego se calcula a una semana
   const etc = eto * numero("kc");
   const neta = Math.max(0, etc - 0.8 * lluvia); // se aprovecha el 80 % de la lluvia
   const eficiencia = Math.min(100, numero("eficiencia")) / 100;

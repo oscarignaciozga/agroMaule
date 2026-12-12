@@ -1,4 +1,4 @@
-# AgroMaule · Monitor de faenas agrícolas
+# AgroVentana · Monitor de faenas agrícolas
 
 Prototipo web (Laboratorio 1, Inteligencia Artificial para la Gestión, MBA UTalca) que apoya la decisión
 de **qué días programar pulverización, riego o cosecha** en las comunas de O'Higgins, Maule, Ñuble y Biobío.
@@ -11,3 +11,4 @@ de **qué días programar pulverización, riego o cosecha** en las comunas de O'
 - `index.html` es la portada; `app.html` contiene el pronóstico y la calculadora.
 - Alertas de granizo (estimado), escarcha, viento fuerte, lluvia y calor excesivo (íconos en `iconos/`): `alertas.js`.
 - Íconos «?» con explicaciones en lenguaje simple: `ayuda.js`.
+- Fondo ilustrado del banner: `banner-agromaule-fondo.svg`.

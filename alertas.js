@@ -74,7 +74,7 @@ function pintarAlertas() {
     <div><strong>${ALERTAS[t].nombre}</strong>
     <span>${porTipo[t].map((a) => `${fechaCorta(a.fecha)} (${a.dato})`).join(" · ")}</span>
     <small>${ALERTAS[t].consejo}</small></div></div>`).join("");
-  caja.innerHTML = `<h2>Alertas a 7 días</h2>
+  caja.innerHTML = `<h2>Alertas a 14 días</h2>
     ${activas.length ? `<div class="alertas">${tarjetas}</div>` : '<p class="sin-alertas">Sin alertas de granizo, escarcha, viento fuerte, lluvia o calor excesivo.</p>'}
     <details class="nota"><summary>Criterios de las alertas</summary>
     <ul>${Object.values(ALERTAS).map((a) => `<li>${a.icono} <b>${a.nombre}:</b> ${a.criterio.replace("ráfagas", "ráfagas " + ayuda("rafaga")).replace("(CAPE)", "(CAPE) " + ayuda("cape")).replace("mínima", "mínima " + ayuda("escarcha"))}.</li>`).join("")}</ul>

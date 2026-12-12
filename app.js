@@ -115,12 +115,12 @@ function pintar() {
   const res = d.time.map((_, i) => faena.evaluar(d, i, pronostico));
   $("criterio").innerHTML = faena.criterio.replace("Déficit diario", "Déficit diario " + ayuda("deficit")).replace("ET₀", "ET₀ " + ayuda("eto"));
   $("dias").innerHTML = res.map(([nivel, detalle], i) =>
-    `<button type="button" class="dia ${nivel}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small><span class="avisos">${iconosDia(pronostico, d.time[i])}</span></button>`).join("");
+    `<button type="button" class="dia ${nivel}${i >= 7 ? " lejano" : ""}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small><span class="avisos">${iconosDia(pronostico, d.time[i])}</span></button>`).join("");
   pintarDetalle();
 
   const buenos = d.time.filter((_, i) => res[i][0] === "ok").map(fechaCorta);
   $("resumen").textContent =
-    `${buenos.length} de 7 ${faena.favorable}${buenos.length ? ": " + buenos.join(", ") : ""}.`;
+    `${buenos.length} de ${d.time.length} ${faena.favorable}${buenos.length ? ": " + buenos.join(", ") : ""}.`;
 
   $("tabla").innerHTML = d.time.map((t, i) => `<tr><td>${fechaCorta(t)}</td>
     <td>${nf(d.temperature_2m_min[i])}</td><td>${nf(d.temperature_2m_max[i])}</td>
@@ -168,6 +168,7 @@ async function cargarClima() {
     latitude: c.latitud,
     longitude: c.longitud,
     timezone: "America/Santiago",
+    forecast_days: 14,
     current: "temperature_2m,relative_humidity_2m,wind_speed_10m,precipitation",
     hourly: "temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cape",
     daily: "temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max,et0_fao_evapotranspiration",

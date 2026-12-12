@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#214F3B"/>
+      <stop offset="0.58" stop-color="#326B4D"/>
+      <stop offset="1" stop-color="#4B805A"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#6E9864"/>
+      <stop offset="1" stop-color="#234F3B"/>
+    </linearGradient>
+    <linearGradient id="fieldDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#527A53"/>
+      <stop offset="1" stop-color="#173F35"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#F2D78B" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#F2D78B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#FFF" opacity=".12"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v520H0z"/>
+  <ellipse cx="1260" cy="115" rx="310" ry="230" fill="url(#glow)"/>
+  <circle cx="1325" cy="115" r="43" fill="#F2D78B" opacity=".86"/>
+  <g fill="none" stroke="#E4F0DE" stroke-linecap="round" opacity=".22">
+    <path d="M1160 78h64c14 0 18-18 5-23-9-4-18 2-18 10M1210 96h89c13 0 18-17 6-23-9-5-19 1-20 10" stroke-width="4"/>
+    <path d="M1390 58h45c11 0 15-14 5-19-7-4-14 1-15 7" stroke-width="3"/>
+  </g>
+  <path fill="#73956B" opacity=".72" d="M0 290c170-35 280-118 453-93 126 18 203 87 355 65 174-25 264-107 418-87 151 19 224 92 374 65v280H0Z"/>
+  <path fill="#527B55" d="M0 350c165-78 287-69 420-40 130 29 239 27 363-36 137-71 230-59 355-15 139 48 267 78 462-2v263H0Z"/>
+  <path fill="url(#field)" d="M0 393c198-47 311-38 469-4 152 32 269 23 416-38 162-67 274-33 414 6 110 30 188 43 301 1v162H0Z"/>
+  <path fill="url(#fieldDark)" d="M0 445c214-37 346-18 514 18 176 37 301 14 454-32 190-57 317-18 469 13 59 12 112 17 163 9v67H0Z"/>
+  <g fill="none" stroke="#C5D6A3" stroke-width="3" opacity=".27">
+    <path d="M690 520c98-72 132-143 153-230"/>
+    <path d="M765 520c97-76 147-157 176-247"/>
+    <path d="M840 520c94-76 156-161 195-251"/>
+    <path d="M915 520c91-70 164-154 212-244"/>
+    <path d="M990 520c87-59 167-136 226-225"/>
+    <path d="M1065 520c79-46 165-110 235-189"/>
+    <path d="M1140 520c67-32 152-77 239-139"/>
+    <path d="M1215 520c57-19 139-47 236-90"/>
+  </g>
+  <g fill="none" stroke="#E8DDA8" stroke-width="2" opacity=".15">
+    <path d="M720 520c113-81 154-165 185-264"/>
+    <path d="M795 520c111-80 164-164 207-258"/>
+    <path d="M870 520c107-73 172-154 225-245"/>
+    <path d="M945 520c102-64 176-141 242-228"/>
+    <path d="M1020 520c96-53 175-122 253-206"/>
+    <path d="M1095 520c85-39 169-96 254-175"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h1600v520H0z" opacity=".24"/>
+</svg>
