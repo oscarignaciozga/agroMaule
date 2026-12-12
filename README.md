@@ -10,3 +10,4 @@ de **qué días programar pulverización, riego o cosecha** en las comunas de O'
 - Calculadora de riego (Kc FAO-56), producto químico y mano de obra: `calculadora.js`.
 - `index.html` es la portada; `app.html` contiene el pronóstico y la calculadora.
 - Alertas de granizo (estimado), escarcha, viento fuerte y lluvia excesiva: `alertas.js`.
+- Íconos «?» con explicaciones en lenguaje simple: `ayuda.js`.

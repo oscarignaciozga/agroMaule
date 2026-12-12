@@ -113,7 +113,7 @@ function pintar() {
     tarjeta("Precipitación", nf(c.precipitation) + " mm");
 
   const res = d.time.map((_, i) => faena.evaluar(d, i, pronostico));
-  $("criterio").textContent = faena.criterio;
+  $("criterio").innerHTML = faena.criterio.replace("Déficit diario", "Déficit diario " + ayuda("deficit")).replace("ET₀", "ET₀ " + ayuda("eto"));
   $("dias").innerHTML = res.map(([nivel, detalle], i) =>
     `<button type="button" class="dia ${nivel}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small><span class="avisos">${iconosDia(pronostico, d.time[i])}</span></button>`).join("");
   pintarDetalle();
@@ -198,7 +198,7 @@ async function cargarIndicadores() {
   try {
     const d = await getJSON("https://mindicador.cl/api");
     $("indicadores").innerHTML = ["dolar", "euro", "uf", "utm"].map((k) =>
-      tarjeta(d[k].nombre, "$" + nf(d[k].valor, 2), "al " + new Date(d[k].fecha).toLocaleDateString("es-CL", { timeZone: "America/Santiago" }))).join("");
+      tarjeta(d[k].nombre + (k === "uf" || k === "utm" ? " " + ayuda(k) : ""), "$" + nf(d[k].valor, 2), "al " + new Date(d[k].fecha).toLocaleDateString("es-CL", { timeZone: "America/Santiago" }))).join("");
     $("estado-ind").textContent = "Valores en pesos chilenos. El dólar afecta el precio de fertilizantes y agroquímicos importados.";
   } catch (e) {
     $("indicadores").innerHTML = "";

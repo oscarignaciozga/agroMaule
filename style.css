@@ -72,3 +72,8 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .aviso { color:#8a6100; font-size:1.05rem; } .aviso.grave { color:#a12622; }
 .oculto { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 summary { cursor:pointer; margin-top:8px; }
+
+.ayuda { display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px; border-radius:50%; border:1.5px solid var(--verde); color:var(--verde); background:#fff; font-size:12px; font-weight:700; cursor:help; vertical-align:middle; flex:none; }
+.ayuda:hover, .ayuda:focus-visible { background:var(--verde); color:#fff; }
+#globo { position:fixed; z-index:10; width:min(260px, calc(100vw - 16px)); background:var(--texto); color:#fff; border-radius:8px; padding:10px 12px; font-size:.82rem; font-weight:400; text-align:left; pointer-events:none; box-shadow:0 4px 14px rgba(0,0,0,.2); }
+#globo strong { display:block; margin-bottom:3px; }

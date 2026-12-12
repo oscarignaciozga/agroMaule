@@ -70,7 +70,7 @@ function pintarAlertas() {
   caja.innerHTML = `<h2>Alertas a 7 días</h2>
     ${activas.length ? `<div class="alertas">${tarjetas}</div>` : '<p class="sin-alertas">Sin alertas de granizo, escarcha, viento fuerte ni lluvia excesiva.</p>'}
     <details class="nota"><summary>Criterios de las alertas</summary>
-    <ul>${Object.values(ALERTAS).map((a) => `<li>${a.icono} <b>${a.nombre}:</b> ${a.criterio}.</li>`).join("")}</ul>
+    <ul>${Object.values(ALERTAS).map((a) => `<li>${a.icono} <b>${a.nombre}:</b> ${a.criterio.replace("ráfagas", "ráfagas " + ayuda("rafaga")).replace("(CAPE)", "(CAPE) " + ayuda("cape")).replace("mínima", "mínima " + ayuda("escarcha"))}.</li>`).join("")}</ul>
     <p>Son umbrales referenciales y no reemplazan los avisos de la Dirección Meteorológica de Chile. El granizo es una estimación a partir de tormentas e inestabilidad: no todos los modelos lo predicen directamente.</p></details>`;
 }
 

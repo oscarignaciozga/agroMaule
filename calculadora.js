@@ -48,8 +48,8 @@ function calcularRiego(ha) {
   const bruta = eficiencia ? neta / eficiencia : 0;
   const m3 = bruta * 10 * ha; // 1 mm sobre 1 ha = 10 m³
   $("res-riego").innerHTML =
-    tarjeta("Demanda del cultivo", nf(etc) + " mm", `ET₀ ${nf(eto)} mm × Kc`) +
-    tarjeta("Lámina a aplicar", nf(bruta) + " mm", `lluvia prevista ${nf(lluvia)} mm`) +
+    tarjeta("Demanda del cultivo " + ayuda("demanda"), nf(etc) + " mm", `ET₀ ${nf(eto)} mm × Kc`) +
+    tarjeta("Lámina a aplicar " + ayuda("lamina"), nf(bruta) + " mm", `lluvia prevista ${nf(lluvia)} mm`) +
     tarjeta("Agua para la semana", nf(m3, 0) + " m³", `en ${nf(ha)} ha`) +
     tarjeta("Promedio diario", nf(m3 / 7, 0) + " m³", "por día");
   $("nota-riego").textContent = `Comuna: ${comunas[$("comuna").value].comuna}. ${ha && !neta ? "La lluvia prevista cubre la demanda de la semana. " : ""}No considera el agua ya almacenada en el suelo, el escurrimiento de lluvias intensas ni la etapa del cultivo.`;
@@ -78,7 +78,7 @@ function calcularMano(ha) {
   const cosecha = !mecanizada && rendCos ? kilos / rendCos : 0;
   const costo = (j) => valor ? "$" + nf(j * valor, 0) : "";
   $("res-mano").innerHTML =
-    tarjeta("Una aplicación", nf(aplicacion) + " jornadas", costo(aplicacion)) +
+    tarjeta("Una aplicación " + ayuda("jornada"), nf(aplicacion) + " jornadas", costo(aplicacion)) +
     tarjeta("Cosecha", mecanizada ? "Mecanizada" : nf(entero(cosecha), 0) + " jornadas", mecanizada ? "no se estima mano de obra" : costo(cosecha)) +
     tarjeta("Producción estimada", nf(kilos / 1000) + " t", "") +
     tarjeta("Cuadrilla para cosechar en 10 días", mecanizada ? "—" : nf(entero(cosecha / 10), 0) + " personas", "");
