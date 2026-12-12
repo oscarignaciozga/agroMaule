@@ -2,6 +2,7 @@
 
 const $ = (id) => document.getElementById(id);
 let comunas = [];
+const CAPITALES = { "O'Higgins": "Rancagua", "Maule": "Talca", "Ñuble": "Chillán", "Biobío": "Concepción" };
 let pronostico = null;
 let diaElegido = null; // fecha cuyo detalle horario está abierto
 let consulta = 0; // evita que una respuesta antigua pise a una nueva
@@ -151,6 +152,7 @@ function pintarDetalle() {
 
 function limpiar() {
   pronostico = null;
+  document.dispatchEvent(new Event("pronostico"));
   ["actual", "dias", "tabla"].forEach((id) => $(id).innerHTML = "");
   $("detalle").hidden = true;
   $("resumen").textContent = "";
@@ -165,7 +167,7 @@ async function cargarClima() {
   $("estado").className = "estado";
   $("estado").textContent = "Consultando pronóstico para " + c.comuna + "…";
   $("ficha-comuna").textContent =
-    `Provincia de ${c.provincia} · ${nf(c.poblacion_2024, 0)} habitantes (Censo 2024) · ${nf(c.superficie_km2)} km² · lat ${c.latitud}, lon ${c.longitud}`;
+    `Región: ${c.region} · Provincia de ${c.provincia} · ${nf(c.poblacion_2024, 0)} habitantes (Censo 2024) · ${nf(c.superficie_km2)} km² · lat ${c.latitud}, lon ${c.longitud}`;
 
   const params = new URLSearchParams({
     latitude: c.latitud,
@@ -181,6 +183,7 @@ async function cargarClima() {
     if (mia !== consulta) return;
     pronostico = datos;
     pintar();
+    document.dispatchEvent(new Event("pronostico"));
     $("estado").textContent = `Datos de ${c.comuna} medidos/pronosticados a las ${datos.current.time.replace("T", " ")} (hora de Chile). Consultado: ${new Date().toLocaleString("es-CL")}`;
   } catch (e) {
     if (mia !== consulta) return;
@@ -206,14 +209,23 @@ async function cargarIndicadores() {
   }
 }
 
+// Muestra solo las comunas de la región elegida y selecciona su capital regional
+function listarComunas() {
+  const region = $("region").value;
+  $("comuna").innerHTML = comunas.map((c, i) => c.region === region ? `<option value="${i}">${c.comuna}</option>` : "").join("");
+  $("comuna").value = comunas.findIndex((c) => c.comuna === CAPITALES[region]);
+  $("comuna").disabled = false;
+}
+
 async function iniciar() {
   cargarIndicadores();
   try {
-    const d = await getJSON("data/comunas_maule.json");
+    const d = await getJSON("data/comunas.json?v=2");
     comunas = [...d.comunas].sort((a, b) => a.comuna.localeCompare(b.comuna, "es"));
-    $("comuna").innerHTML = comunas.map((c, i) => `<option value="${i}">${c.comuna}</option>`).join("");
-    $("comuna").value = comunas.findIndex((c) => c.comuna === "Talca");
-    $("comuna").disabled = false;
+    $("region").innerHTML = Object.keys(CAPITALES).map((r) => `<option>${r}</option>`).join("");
+    $("region").value = "Maule";
+    $("region").disabled = false;
+    listarComunas();
     $("fecha-scraping").textContent = d.extraido.split("-").reverse().join("-");
     cargarClima();
   } catch (e) {
@@ -222,6 +234,7 @@ async function iniciar() {
   }
 }
 
+$("region").addEventListener("change", () => { listarComunas(); cargarClima(); });
 $("comuna").addEventListener("change", cargarClima);
 $("faena").addEventListener("change", pintar);
 $("dias").addEventListener("click", (ev) => {

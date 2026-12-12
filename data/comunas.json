@@ -1,0 +1,1177 @@
+{
+  "fuente": "https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile",
+  "licencia": "CC BY-SA 4.0",
+  "extraido": "2026-12-12",
+  "comunas": [
+    {
+      "codigo": "06101",
+      "region": "O'Higgins",
+      "comuna": "Rancagua",
+      "provincia": "Cachapoal",
+      "superficie_km2": 260.3,
+      "poblacion_2024": 257744,
+      "latitud": -34.162,
+      "longitud": -70.741
+    },
+    {
+      "codigo": "06102",
+      "region": "O'Higgins",
+      "comuna": "Codegua",
+      "provincia": "Cachapoal",
+      "superficie_km2": 287.0,
+      "poblacion_2024": 13955,
+      "latitud": -34.033,
+      "longitud": -70.667
+    },
+    {
+      "codigo": "06103",
+      "region": "O'Higgins",
+      "comuna": "Coinco",
+      "provincia": "Cachapoal",
+      "superficie_km2": 98.0,
+      "poblacion_2024": 7916,
+      "latitud": -34.273,
+      "longitud": -70.953
+    },
+    {
+      "codigo": "06104",
+      "region": "O'Higgins",
+      "comuna": "Coltauco",
+      "provincia": "Cachapoal",
+      "superficie_km2": 225.0,
+      "poblacion_2024": 21373,
+      "latitud": -34.297,
+      "longitud": -71.092
+    },
+    {
+      "codigo": "06105",
+      "region": "O'Higgins",
+      "comuna": "Doñihue",
+      "provincia": "Cachapoal",
+      "superficie_km2": 78.0,
+      "poblacion_2024": 21925,
+      "latitud": -34.185,
+      "longitud": -70.884
+    },
+    {
+      "codigo": "06106",
+      "region": "O'Higgins",
+      "comuna": "Graneros",
+      "provincia": "Cachapoal",
+      "superficie_km2": 113.0,
+      "poblacion_2024": 35938,
+      "latitud": -34.063,
+      "longitud": -70.721
+    },
+    {
+      "codigo": "06107",
+      "region": "O'Higgins",
+      "comuna": "Las Cabras",
+      "provincia": "Cachapoal",
+      "superficie_km2": 749.0,
+      "poblacion_2024": 27554,
+      "latitud": -34.285,
+      "longitud": -71.31
+    },
+    {
+      "codigo": "06108",
+      "region": "O'Higgins",
+      "comuna": "Machalí",
+      "provincia": "Cachapoal",
+      "superficie_km2": 2597.0,
+      "poblacion_2024": 60875,
+      "latitud": -34.185,
+      "longitud": -70.662
+    },
+    {
+      "codigo": "06109",
+      "region": "O'Higgins",
+      "comuna": "Malloa",
+      "provincia": "Cachapoal",
+      "superficie_km2": 113.0,
+      "poblacion_2024": 13882,
+      "latitud": -34.445,
+      "longitud": -70.945
+    },
+    {
+      "codigo": "06110",
+      "region": "O'Higgins",
+      "comuna": "Mostazal",
+      "provincia": "Cachapoal",
+      "superficie_km2": 524.0,
+      "poblacion_2024": 27394,
+      "latitud": -33.977,
+      "longitud": -70.709
+    },
+    {
+      "codigo": "06111",
+      "region": "O'Higgins",
+      "comuna": "Olivar",
+      "provincia": "Cachapoal",
+      "superficie_km2": 45.0,
+      "poblacion_2024": 13901,
+      "latitud": -34.214,
+      "longitud": -70.819
+    },
+    {
+      "codigo": "06112",
+      "region": "O'Higgins",
+      "comuna": "Peumo",
+      "provincia": "Cachapoal",
+      "superficie_km2": 153.1,
+      "poblacion_2024": 14243,
+      "latitud": -34.389,
+      "longitud": -71.171
+    },
+    {
+      "codigo": "06113",
+      "region": "O'Higgins",
+      "comuna": "Pichidegua",
+      "provincia": "Cachapoal",
+      "superficie_km2": 320.0,
+      "poblacion_2024": 20363,
+      "latitud": -34.357,
+      "longitud": -71.287
+    },
+    {
+      "codigo": "06114",
+      "region": "O'Higgins",
+      "comuna": "Quinta de Tilcoco",
+      "provincia": "Cachapoal",
+      "superficie_km2": 93.0,
+      "poblacion_2024": 13558,
+      "latitud": -34.357,
+      "longitud": -70.969
+    },
+    {
+      "codigo": "06115",
+      "region": "O'Higgins",
+      "comuna": "Rengo",
+      "provincia": "Cachapoal",
+      "superficie_km2": 755.0,
+      "poblacion_2024": 63620,
+      "latitud": -34.402,
+      "longitud": -70.856
+    },
+    {
+      "codigo": "06116",
+      "region": "O'Higgins",
+      "comuna": "Requínoa",
+      "provincia": "Cachapoal",
+      "superficie_km2": 673.0,
+      "poblacion_2024": 29508,
+      "latitud": -34.283,
+      "longitud": -70.806
+    },
+    {
+      "codigo": "06117",
+      "region": "O'Higgins",
+      "comuna": "San Vicente",
+      "provincia": "Cachapoal",
+      "superficie_km2": 497.8,
+      "poblacion_2024": 49559,
+      "latitud": -34.083,
+      "longitud": -71.75
+    },
+    {
+      "codigo": "06201",
+      "region": "O'Higgins",
+      "comuna": "Pichilemu",
+      "provincia": "Cardenal Caro",
+      "superficie_km2": 749.1,
+      "poblacion_2024": 19847,
+      "latitud": -34.402,
+      "longitud": -72.009
+    },
+    {
+      "codigo": "06202",
+      "region": "O'Higgins",
+      "comuna": "La Estrella",
+      "provincia": "Cardenal Caro",
+      "superficie_km2": 435.0,
+      "poblacion_2024": 4609,
+      "latitud": -34.2,
+      "longitud": -71.667
+    },
+    {
+      "codigo": "06203",
+      "region": "O'Higgins",
+      "comuna": "Litueche",
+      "provincia": "Cardenal Caro",
+      "superficie_km2": 619.0,
+      "poblacion_2024": 8852,
+      "latitud": -34.119,
+      "longitud": -71.728
+    },
+    {
+      "codigo": "06204",
+      "region": "O'Higgins",
+      "comuna": "Marchigüe",
+      "provincia": "Cardenal Caro",
+      "superficie_km2": 660.0,
+      "poblacion_2024": 8715,
+      "latitud": -34.4,
+      "longitud": -71.633
+    },
+    {
+      "codigo": "06205",
+      "region": "O'Higgins",
+      "comuna": "Navidad",
+      "provincia": "Cardenal Caro",
+      "superficie_km2": 300.0,
+      "poblacion_2024": 8885,
+      "latitud": -33.95,
+      "longitud": -71.833
+    },
+    {
+      "codigo": "06206",
+      "region": "O'Higgins",
+      "comuna": "Paredones",
+      "provincia": "Cardenal Caro",
+      "superficie_km2": 562.0,
+      "poblacion_2024": 7228,
+      "latitud": -34.661,
+      "longitud": -71.894
+    },
+    {
+      "codigo": "06301",
+      "region": "O'Higgins",
+      "comuna": "San Fernando",
+      "provincia": "Colchagua",
+      "superficie_km2": 2441.0,
+      "poblacion_2024": 75585,
+      "latitud": -34.584,
+      "longitud": -70.987
+    },
+    {
+      "codigo": "06302",
+      "region": "O'Higgins",
+      "comuna": "Chépica",
+      "provincia": "Colchagua",
+      "superficie_km2": 503.0,
+      "poblacion_2024": 15668,
+      "latitud": -34.733,
+      "longitud": -71.283
+    },
+    {
+      "codigo": "06303",
+      "region": "O'Higgins",
+      "comuna": "Chimbarongo",
+      "provincia": "Colchagua",
+      "superficie_km2": 498.0,
+      "poblacion_2024": 37258,
+      "latitud": -34.708,
+      "longitud": -71.042
+    },
+    {
+      "codigo": "06304",
+      "region": "O'Higgins",
+      "comuna": "Lolol",
+      "provincia": "Colchagua",
+      "superficie_km2": 597.0,
+      "poblacion_2024": 7791,
+      "latitud": -34.731,
+      "longitud": -71.636
+    },
+    {
+      "codigo": "06305",
+      "region": "O'Higgins",
+      "comuna": "Nancagua",
+      "provincia": "Colchagua",
+      "superficie_km2": 111.0,
+      "poblacion_2024": 18723,
+      "latitud": -34.649,
+      "longitud": -71.203
+    },
+    {
+      "codigo": "06306",
+      "region": "O'Higgins",
+      "comuna": "Palmilla",
+      "provincia": "Colchagua",
+      "superficie_km2": 237.0,
+      "poblacion_2024": 13060,
+      "latitud": -34.604,
+      "longitud": -71.358
+    },
+    {
+      "codigo": "06307",
+      "region": "O'Higgins",
+      "comuna": "Peralillo",
+      "provincia": "Colchagua",
+      "superficie_km2": 282.6,
+      "poblacion_2024": 12493,
+      "latitud": -34.483,
+      "longitud": -71.483
+    },
+    {
+      "codigo": "06308",
+      "region": "O'Higgins",
+      "comuna": "Placilla",
+      "provincia": "Colchagua",
+      "superficie_km2": 146.9,
+      "poblacion_2024": 9438,
+      "latitud": -34.633,
+      "longitud": -71.117
+    },
+    {
+      "codigo": "06309",
+      "region": "O'Higgins",
+      "comuna": "Pumanque",
+      "provincia": "Colchagua",
+      "superficie_km2": 441.0,
+      "poblacion_2024": 4559,
+      "latitud": -34.605,
+      "longitud": -71.644
+    },
+    {
+      "codigo": "06310",
+      "region": "O'Higgins",
+      "comuna": "Santa Cruz",
+      "provincia": "Colchagua",
+      "superficie_km2": 419.5,
+      "poblacion_2024": 41209,
+      "latitud": -34.631,
+      "longitud": -71.359
+    },
+    {
+      "codigo": "07101",
+      "region": "Maule",
+      "comuna": "Talca",
+      "provincia": "Talca",
+      "superficie_km2": 232.0,
+      "poblacion_2024": 232131,
+      "latitud": -35.423,
+      "longitud": -71.657
+    },
+    {
+      "codigo": "07102",
+      "region": "Maule",
+      "comuna": "Constitución",
+      "provincia": "Talca",
+      "superficie_km2": 1344.0,
+      "poblacion_2024": 47004,
+      "latitud": -35.339,
+      "longitud": -72.414
+    },
+    {
+      "codigo": "07103",
+      "region": "Maule",
+      "comuna": "Curepto",
+      "provincia": "Talca",
+      "superficie_km2": 1073.8,
+      "poblacion_2024": 9519,
+      "latitud": -35.083,
+      "longitud": -72.017
+    },
+    {
+      "codigo": "07104",
+      "region": "Maule",
+      "comuna": "Empedrado",
+      "provincia": "Talca",
+      "superficie_km2": 565.0,
+      "poblacion_2024": 3990,
+      "latitud": -35.591,
+      "longitud": -72.273
+    },
+    {
+      "codigo": "07105",
+      "region": "Maule",
+      "comuna": "Maule",
+      "provincia": "Talca",
+      "superficie_km2": 190.0,
+      "poblacion_2024": 61081,
+      "latitud": -35.516,
+      "longitud": -71.572
+    },
+    {
+      "codigo": "07106",
+      "region": "Maule",
+      "comuna": "Pelarco",
+      "provincia": "Talca",
+      "superficie_km2": 332.0,
+      "poblacion_2024": 9229,
+      "latitud": -35.378,
+      "longitud": -71.445
+    },
+    {
+      "codigo": "07107",
+      "region": "Maule",
+      "comuna": "Pencahue",
+      "provincia": "Talca",
+      "superficie_km2": 956.8,
+      "poblacion_2024": 9181,
+      "latitud": -35.391,
+      "longitud": -71.8
+    },
+    {
+      "codigo": "07108",
+      "region": "Maule",
+      "comuna": "Río Claro",
+      "provincia": "Talca",
+      "superficie_km2": 431.0,
+      "poblacion_2024": 14276,
+      "latitud": -35.217,
+      "longitud": -71.25
+    },
+    {
+      "codigo": "07109",
+      "region": "Maule",
+      "comuna": "San Clemente",
+      "provincia": "Talca",
+      "superficie_km2": 4504.0,
+      "poblacion_2024": 47380,
+      "latitud": -35.534,
+      "longitud": -71.486
+    },
+    {
+      "codigo": "07110",
+      "region": "Maule",
+      "comuna": "San Rafael",
+      "provincia": "Talca",
+      "superficie_km2": 263.5,
+      "poblacion_2024": 11230,
+      "latitud": -35.317,
+      "longitud": -71.533
+    },
+    {
+      "codigo": "07201",
+      "region": "Maule",
+      "comuna": "Cauquenes",
+      "provincia": "Cauquenes",
+      "superficie_km2": 2216.0,
+      "poblacion_2024": 42798,
+      "latitud": -35.964,
+      "longitud": -72.317
+    },
+    {
+      "codigo": "07202",
+      "region": "Maule",
+      "comuna": "Chanco",
+      "provincia": "Cauquenes",
+      "superficie_km2": 530.0,
+      "poblacion_2024": 9446,
+      "latitud": -35.729,
+      "longitud": -72.53
+    },
+    {
+      "codigo": "07203",
+      "region": "Maule",
+      "comuna": "Pelluhue",
+      "provincia": "Cauquenes",
+      "superficie_km2": 371.0,
+      "poblacion_2024": 8578,
+      "latitud": -35.814,
+      "longitud": -72.574
+    },
+    {
+      "codigo": "07301",
+      "region": "Maule",
+      "comuna": "Curicó",
+      "provincia": "Curicó",
+      "superficie_km2": 1328.0,
+      "poblacion_2024": 159968,
+      "latitud": -34.976,
+      "longitud": -71.224
+    },
+    {
+      "codigo": "07302",
+      "region": "Maule",
+      "comuna": "Hualañé",
+      "provincia": "Curicó",
+      "superficie_km2": 629.0,
+      "poblacion_2024": 10775,
+      "latitud": -34.983,
+      "longitud": -71.817
+    },
+    {
+      "codigo": "07303",
+      "region": "Maule",
+      "comuna": "Licantén",
+      "provincia": "Curicó",
+      "superficie_km2": 273.0,
+      "poblacion_2024": 6892,
+      "latitud": -34.983,
+      "longitud": -72.0
+    },
+    {
+      "codigo": "07304",
+      "region": "Maule",
+      "comuna": "Molina",
+      "provincia": "Curicó",
+      "superficie_km2": 1552.0,
+      "poblacion_2024": 48949,
+      "latitud": -35.09,
+      "longitud": -71.279
+    },
+    {
+      "codigo": "07305",
+      "region": "Maule",
+      "comuna": "Rauco",
+      "provincia": "Curicó",
+      "superficie_km2": 309.0,
+      "poblacion_2024": 11266,
+      "latitud": -34.929,
+      "longitud": -71.311
+    },
+    {
+      "codigo": "07306",
+      "region": "Maule",
+      "comuna": "Romeral",
+      "provincia": "Curicó",
+      "superficie_km2": 1597.0,
+      "poblacion_2024": 17233,
+      "latitud": -34.967,
+      "longitud": -71.133
+    },
+    {
+      "codigo": "07307",
+      "region": "Maule",
+      "comuna": "Sagrada Familia",
+      "provincia": "Curicó",
+      "superficie_km2": 548.8,
+      "poblacion_2024": 19427,
+      "latitud": -35.0,
+      "longitud": -71.383
+    },
+    {
+      "codigo": "07308",
+      "region": "Maule",
+      "comuna": "Teno",
+      "provincia": "Curicó",
+      "superficie_km2": 618.4,
+      "poblacion_2024": 30113,
+      "latitud": -34.873,
+      "longitud": -71.162
+    },
+    {
+      "codigo": "07309",
+      "region": "Maule",
+      "comuna": "Vichuquén",
+      "provincia": "Curicó",
+      "superficie_km2": 426.0,
+      "poblacion_2024": 4716,
+      "latitud": -34.823,
+      "longitud": -72.035
+    },
+    {
+      "codigo": "07401",
+      "region": "Maule",
+      "comuna": "Linares",
+      "provincia": "Linares",
+      "superficie_km2": 1466.0,
+      "poblacion_2024": 96744,
+      "latitud": -35.85,
+      "longitud": -71.585
+    },
+    {
+      "codigo": "07402",
+      "region": "Maule",
+      "comuna": "Colbún",
+      "provincia": "Linares",
+      "superficie_km2": 2899.9,
+      "poblacion_2024": 22637,
+      "latitud": -35.7,
+      "longitud": -71.417
+    },
+    {
+      "codigo": "07403",
+      "region": "Maule",
+      "comuna": "Longaví",
+      "provincia": "Linares",
+      "superficie_km2": 1454.0,
+      "poblacion_2024": 33209,
+      "latitud": -35.966,
+      "longitud": -71.682
+    },
+    {
+      "codigo": "07404",
+      "region": "Maule",
+      "comuna": "Parral",
+      "provincia": "Linares",
+      "superficie_km2": 1638.0,
+      "poblacion_2024": 45323,
+      "latitud": -36.147,
+      "longitud": -71.822
+    },
+    {
+      "codigo": "07405",
+      "region": "Maule",
+      "comuna": "Retiro",
+      "provincia": "Linares",
+      "superficie_km2": 827.0,
+      "poblacion_2024": 22310,
+      "latitud": -36.046,
+      "longitud": -71.759
+    },
+    {
+      "codigo": "07406",
+      "region": "Maule",
+      "comuna": "San Javier",
+      "provincia": "Linares",
+      "superficie_km2": 1313.0,
+      "poblacion_2024": 49559,
+      "latitud": -35.05,
+      "longitud": -71.467
+    },
+    {
+      "codigo": "07407",
+      "region": "Maule",
+      "comuna": "Villa Alegre",
+      "provincia": "Linares",
+      "superficie_km2": 190.0,
+      "poblacion_2024": 17919,
+      "latitud": -35.665,
+      "longitud": -71.742
+    },
+    {
+      "codigo": "07408",
+      "region": "Maule",
+      "comuna": "Yerbas Buenas",
+      "provincia": "Linares",
+      "superficie_km2": 262.0,
+      "poblacion_2024": 20035,
+      "latitud": -35.75,
+      "longitud": -71.583
+    },
+    {
+      "codigo": "16101",
+      "region": "Ñuble",
+      "comuna": "Chillán",
+      "provincia": "Diguillín",
+      "superficie_km2": 511.2,
+      "poblacion_2024": 190382,
+      "latitud": -36.601,
+      "longitud": -72.109
+    },
+    {
+      "codigo": "16102",
+      "region": "Ñuble",
+      "comuna": "Bulnes",
+      "provincia": "Diguillín",
+      "superficie_km2": 425.4,
+      "poblacion_2024": 23863,
+      "latitud": -36.739,
+      "longitud": -72.292
+    },
+    {
+      "codigo": "16103",
+      "region": "Ñuble",
+      "comuna": "Chillán Viejo",
+      "provincia": "Diguillín",
+      "superficie_km2": 291.8,
+      "poblacion_2024": 32688,
+      "latitud": -36.633,
+      "longitud": -72.14
+    },
+    {
+      "codigo": "16104",
+      "region": "Ñuble",
+      "comuna": "El Carmen",
+      "provincia": "Diguillín",
+      "superficie_km2": 664.3,
+      "poblacion_2024": 13186,
+      "latitud": -36.9,
+      "longitud": -72.033
+    },
+    {
+      "codigo": "16105",
+      "region": "Ñuble",
+      "comuna": "Pemuco",
+      "provincia": "Diguillín",
+      "superficie_km2": 562.7,
+      "poblacion_2024": 8930,
+      "latitud": -36.978,
+      "longitud": -72.091
+    },
+    {
+      "codigo": "16106",
+      "region": "Ñuble",
+      "comuna": "Pinto",
+      "provincia": "Diguillín",
+      "superficie_km2": 1164.0,
+      "poblacion_2024": 12502,
+      "latitud": -36.7,
+      "longitud": -71.9
+    },
+    {
+      "codigo": "16107",
+      "region": "Ñuble",
+      "comuna": "Quillón",
+      "provincia": "Diguillín",
+      "superficie_km2": 423.0,
+      "poblacion_2024": 19165,
+      "latitud": -36.738,
+      "longitud": -72.469
+    },
+    {
+      "codigo": "16108",
+      "region": "Ñuble",
+      "comuna": "San Ignacio",
+      "provincia": "Diguillín",
+      "superficie_km2": 363.6,
+      "poblacion_2024": 17405,
+      "latitud": -36.8,
+      "longitud": -72.033
+    },
+    {
+      "codigo": "16109",
+      "region": "Ñuble",
+      "comuna": "Yungay",
+      "provincia": "Diguillín",
+      "superficie_km2": 823.5,
+      "poblacion_2024": 18680,
+      "latitud": -37.1044,
+      "longitud": -71.9308
+    },
+    {
+      "codigo": "16201",
+      "region": "Ñuble",
+      "comuna": "Quirihue",
+      "provincia": "Itata",
+      "superficie_km2": 589.0,
+      "poblacion_2024": 11746,
+      "latitud": -36.281,
+      "longitud": -72.545
+    },
+    {
+      "codigo": "16202",
+      "region": "Ñuble",
+      "comuna": "Cobquecura",
+      "provincia": "Itata",
+      "superficie_km2": 570.3,
+      "poblacion_2024": 5495,
+      "latitud": -36.133,
+      "longitud": -72.783
+    },
+    {
+      "codigo": "16203",
+      "region": "Ñuble",
+      "comuna": "Coelemu",
+      "provincia": "Itata",
+      "superficie_km2": 342.3,
+      "poblacion_2024": 15895,
+      "latitud": -36.485,
+      "longitud": -72.694
+    },
+    {
+      "codigo": "16204",
+      "region": "Ñuble",
+      "comuna": "Ninhue",
+      "provincia": "Itata",
+      "superficie_km2": 401.2,
+      "poblacion_2024": 5763,
+      "latitud": -36.401,
+      "longitud": -72.397
+    },
+    {
+      "codigo": "16205",
+      "region": "Ñuble",
+      "comuna": "Portezuelo",
+      "provincia": "Itata",
+      "superficie_km2": 282.3,
+      "poblacion_2024": 5203,
+      "latitud": -36.533,
+      "longitud": -72.433
+    },
+    {
+      "codigo": "16206",
+      "region": "Ñuble",
+      "comuna": "Ránquil",
+      "provincia": "Itata",
+      "superficie_km2": 248.3,
+      "poblacion_2024": 6508,
+      "latitud": -36.65,
+      "longitud": -72.55
+    },
+    {
+      "codigo": "16207",
+      "region": "Ñuble",
+      "comuna": "Treguaco",
+      "provincia": "Itata",
+      "superficie_km2": 313.1,
+      "poblacion_2024": 6124,
+      "latitud": -36.429,
+      "longitud": -72.665
+    },
+    {
+      "codigo": "16301",
+      "region": "Ñuble",
+      "comuna": "San Carlos",
+      "provincia": "Punilla",
+      "superficie_km2": 874.0,
+      "poblacion_2024": 55847,
+      "latitud": -36.422,
+      "longitud": -71.959
+    },
+    {
+      "codigo": "16302",
+      "region": "Ñuble",
+      "comuna": "Coihueco",
+      "provincia": "Punilla",
+      "superficie_km2": 1776.6,
+      "poblacion_2024": 29766,
+      "latitud": -35.783,
+      "longitud": -72.433
+    },
+    {
+      "codigo": "16303",
+      "region": "Ñuble",
+      "comuna": "Ñiquén",
+      "provincia": "Punilla",
+      "superficie_km2": 493.1,
+      "poblacion_2024": 12797,
+      "latitud": -36.287,
+      "longitud": -71.899
+    },
+    {
+      "codigo": "16304",
+      "region": "Ñuble",
+      "comuna": "San Fabián",
+      "provincia": "Punilla",
+      "superficie_km2": 1568.3,
+      "poblacion_2024": 4245,
+      "latitud": -36.554,
+      "longitud": -71.549
+    },
+    {
+      "codigo": "16305",
+      "region": "Ñuble",
+      "comuna": "San Nicolás",
+      "provincia": "Punilla",
+      "superficie_km2": 490.5,
+      "poblacion_2024": 15099,
+      "latitud": -36.883,
+      "longitud": -72.483
+    },
+    {
+      "codigo": "08101",
+      "region": "Biobío",
+      "comuna": "Concepción",
+      "provincia": "Concepción",
+      "superficie_km2": 221.6,
+      "poblacion_2024": 230375,
+      "latitud": -36.815,
+      "longitud": -73.029
+    },
+    {
+      "codigo": "08102",
+      "region": "Biobío",
+      "comuna": "Coronel",
+      "provincia": "Concepción",
+      "superficie_km2": 279.4,
+      "poblacion_2024": 123648,
+      "latitud": -36.982,
+      "longitud": -73.157
+    },
+    {
+      "codigo": "08103",
+      "region": "Biobío",
+      "comuna": "Chiguayante",
+      "provincia": "Concepción",
+      "superficie_km2": 71.5,
+      "poblacion_2024": 85822,
+      "latitud": -36.909,
+      "longitud": -73.028
+    },
+    {
+      "codigo": "08104",
+      "region": "Biobío",
+      "comuna": "Florida",
+      "provincia": "Concepción",
+      "superficie_km2": 608.6,
+      "poblacion_2024": 12958,
+      "latitud": -36.821,
+      "longitud": -72.662
+    },
+    {
+      "codigo": "08105",
+      "region": "Biobío",
+      "comuna": "Hualqui",
+      "provincia": "Concepción",
+      "superficie_km2": 530.5,
+      "poblacion_2024": 25798,
+      "latitud": -36.967,
+      "longitud": -72.933
+    },
+    {
+      "codigo": "08106",
+      "region": "Biobío",
+      "comuna": "Lota",
+      "provincia": "Concepción",
+      "superficie_km2": 135.8,
+      "poblacion_2024": 39980,
+      "latitud": -37.089,
+      "longitud": -73.155
+    },
+    {
+      "codigo": "08107",
+      "region": "Biobío",
+      "comuna": "Penco",
+      "provincia": "Concepción",
+      "superficie_km2": 107.6,
+      "poblacion_2024": 48971,
+      "latitud": -36.742,
+      "longitud": -72.998
+    },
+    {
+      "codigo": "08108",
+      "region": "Biobío",
+      "comuna": "San Pedro de La Paz",
+      "provincia": "Concepción",
+      "superficie_km2": 112.5,
+      "poblacion_2024": 150992,
+      "latitud": -36.864,
+      "longitud": -73.108
+    },
+    {
+      "codigo": "08109",
+      "region": "Biobío",
+      "comuna": "Santa Juana",
+      "provincia": "Concepción",
+      "superficie_km2": 731.2,
+      "poblacion_2024": 14947,
+      "latitud": -37.1793,
+      "longitud": -72.9353
+    },
+    {
+      "codigo": "08110",
+      "region": "Biobío",
+      "comuna": "Talcahuano",
+      "provincia": "Concepción",
+      "superficie_km2": 92.3,
+      "poblacion_2024": 147322,
+      "latitud": -36.736,
+      "longitud": -73.105
+    },
+    {
+      "codigo": "08111",
+      "region": "Biobío",
+      "comuna": "Tomé",
+      "provincia": "Concepción",
+      "superficie_km2": 494.5,
+      "poblacion_2024": 56907,
+      "latitud": -36.624,
+      "longitud": -72.95
+    },
+    {
+      "codigo": "08112",
+      "region": "Biobío",
+      "comuna": "Hualpén",
+      "provincia": "Concepción",
+      "superficie_km2": 53.5,
+      "poblacion_2024": 87731,
+      "latitud": -36.789,
+      "longitud": -73.11
+    },
+    {
+      "codigo": "08201",
+      "region": "Biobío",
+      "comuna": "Lebu",
+      "provincia": "Arauco",
+      "superficie_km2": 561.4,
+      "poblacion_2024": 25247,
+      "latitud": -37.606,
+      "longitud": -73.643
+    },
+    {
+      "codigo": "08202",
+      "region": "Biobío",
+      "comuna": "Arauco",
+      "provincia": "Arauco",
+      "superficie_km2": 956.1,
+      "poblacion_2024": 37173,
+      "latitud": -37.257,
+      "longitud": -73.284
+    },
+    {
+      "codigo": "08203",
+      "region": "Biobío",
+      "comuna": "Cañete",
+      "provincia": "Arauco",
+      "superficie_km2": 1089.2,
+      "poblacion_2024": 34640,
+      "latitud": -37.8013,
+      "longitud": -73.3962
+    },
+    {
+      "codigo": "08204",
+      "region": "Biobío",
+      "comuna": "Contulmo",
+      "provincia": "Arauco",
+      "superficie_km2": 638.8,
+      "poblacion_2024": 5905,
+      "latitud": -38.005,
+      "longitud": -73.225
+    },
+    {
+      "codigo": "08205",
+      "region": "Biobío",
+      "comuna": "Curanilahue",
+      "provincia": "Arauco",
+      "superficie_km2": 994.3,
+      "poblacion_2024": 31119,
+      "latitud": -37.472,
+      "longitud": -73.348
+    },
+    {
+      "codigo": "08206",
+      "region": "Biobío",
+      "comuna": "Los Álamos",
+      "provincia": "Arauco",
+      "superficie_km2": 599.1,
+      "poblacion_2024": 21950,
+      "latitud": -37.621,
+      "longitud": -73.456
+    },
+    {
+      "codigo": "08207",
+      "region": "Biobío",
+      "comuna": "Tirúa",
+      "provincia": "Arauco",
+      "superficie_km2": 624.4,
+      "poblacion_2024": 10208,
+      "latitud": -38.339,
+      "longitud": -73.484
+    },
+    {
+      "codigo": "08301",
+      "region": "Biobío",
+      "comuna": "Los Ángeles",
+      "provincia": "Biobío",
+      "superficie_km2": 1748.2,
+      "poblacion_2024": 219441,
+      "latitud": -36.944,
+      "longitud": -72.351
+    },
+    {
+      "codigo": "08302",
+      "region": "Biobío",
+      "comuna": "Antuco",
+      "provincia": "Biobío",
+      "superficie_km2": 1884.1,
+      "poblacion_2024": 4373,
+      "latitud": -37.327,
+      "longitud": -71.678
+    },
+    {
+      "codigo": "08303",
+      "region": "Biobío",
+      "comuna": "Cabrero",
+      "provincia": "Biobío",
+      "superficie_km2": 639.8,
+      "poblacion_2024": 31256,
+      "latitud": -37.039,
+      "longitud": -72.399
+    },
+    {
+      "codigo": "08304",
+      "region": "Biobío",
+      "comuna": "Laja",
+      "provincia": "Biobío",
+      "superficie_km2": 339.8,
+      "poblacion_2024": 23706,
+      "latitud": -37.267,
+      "longitud": -72.7
+    },
+    {
+      "codigo": "08305",
+      "region": "Biobío",
+      "comuna": "Mulchén",
+      "provincia": "Biobío",
+      "superficie_km2": 1925.3,
+      "poblacion_2024": 29036,
+      "latitud": -37.715,
+      "longitud": -72.239
+    },
+    {
+      "codigo": "08306",
+      "region": "Biobío",
+      "comuna": "Nacimiento",
+      "provincia": "Biobío",
+      "superficie_km2": 934.9,
+      "poblacion_2024": 26140,
+      "latitud": -37.501,
+      "longitud": -72.676
+    },
+    {
+      "codigo": "08307",
+      "region": "Biobío",
+      "comuna": "Negrete",
+      "provincia": "Biobío",
+      "superficie_km2": 156.5,
+      "poblacion_2024": 10723,
+      "latitud": -37.583,
+      "longitud": -72.517
+    },
+    {
+      "codigo": "08308",
+      "region": "Biobío",
+      "comuna": "Quilaco",
+      "provincia": "Biobío",
+      "superficie_km2": 1123.7,
+      "poblacion_2024": 4440,
+      "latitud": -37.68,
+      "longitud": -72.007
+    },
+    {
+      "codigo": "08309",
+      "region": "Biobío",
+      "comuna": "Quilleco",
+      "provincia": "Biobío",
+      "superficie_km2": 1121.8,
+      "poblacion_2024": 9700,
+      "latitud": -37.467,
+      "longitud": -71.967
+    },
+    {
+      "codigo": "08310",
+      "region": "Biobío",
+      "comuna": "San Rosendo",
+      "provincia": "Biobío",
+      "superficie_km2": 92.4,
+      "poblacion_2024": 3575,
+      "latitud": -37.258,
+      "longitud": -72.716
+    },
+    {
+      "codigo": "08311",
+      "region": "Biobío",
+      "comuna": "Santa Bárbara",
+      "provincia": "Biobío",
+      "superficie_km2": 1254.9,
+      "poblacion_2024": 14075,
+      "latitud": -37.663,
+      "longitud": -72.018
+    },
+    {
+      "codigo": "08312",
+      "region": "Biobío",
+      "comuna": "Tucapel",
+      "provincia": "Biobío",
+      "superficie_km2": 914.9,
+      "poblacion_2024": 15729,
+      "latitud": -37.633,
+      "longitud": -73.333
+    },
+    {
+      "codigo": "08313",
+      "region": "Biobío",
+      "comuna": "Yumbel",
+      "provincia": "Biobío",
+      "superficie_km2": 727.0,
+      "poblacion_2024": 23170,
+      "latitud": -37.096,
+      "longitud": -72.556
+    },
+    {
+      "codigo": "08314",
+      "region": "Biobío",
+      "comuna": "Alto Biobío",
+      "provincia": "Biobío",
+      "superficie_km2": 2124.6,
+      "poblacion_2024": 6016,
+      "latitud": -38.05,
+      "longitud": -71.3167
+    }
+  ]
+}

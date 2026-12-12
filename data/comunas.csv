@@ -1,0 +1,118 @@
+codigo,region,comuna,provincia,superficie_km2,poblacion_2024,latitud,longitud
+06101,O'Higgins,Rancagua,Cachapoal,260.3,257744,-34.162,-70.741
+06102,O'Higgins,Codegua,Cachapoal,287.0,13955,-34.033,-70.667
+06103,O'Higgins,Coinco,Cachapoal,98.0,7916,-34.273,-70.953
+06104,O'Higgins,Coltauco,Cachapoal,225.0,21373,-34.297,-71.092
+06105,O'Higgins,Doñihue,Cachapoal,78.0,21925,-34.185,-70.884
+06106,O'Higgins,Graneros,Cachapoal,113.0,35938,-34.063,-70.721
+06107,O'Higgins,Las Cabras,Cachapoal,749.0,27554,-34.285,-71.31
+06108,O'Higgins,Machalí,Cachapoal,2597.0,60875,-34.185,-70.662
+06109,O'Higgins,Malloa,Cachapoal,113.0,13882,-34.445,-70.945
+06110,O'Higgins,Mostazal,Cachapoal,524.0,27394,-33.977,-70.709
+06111,O'Higgins,Olivar,Cachapoal,45.0,13901,-34.214,-70.819
+06112,O'Higgins,Peumo,Cachapoal,153.1,14243,-34.389,-71.171
+06113,O'Higgins,Pichidegua,Cachapoal,320.0,20363,-34.357,-71.287
+06114,O'Higgins,Quinta de Tilcoco,Cachapoal,93.0,13558,-34.357,-70.969
+06115,O'Higgins,Rengo,Cachapoal,755.0,63620,-34.402,-70.856
+06116,O'Higgins,Requínoa,Cachapoal,673.0,29508,-34.283,-70.806
+06117,O'Higgins,San Vicente,Cachapoal,497.8,49559,-34.083,-71.75
+06201,O'Higgins,Pichilemu,Cardenal Caro,749.1,19847,-34.402,-72.009
+06202,O'Higgins,La Estrella,Cardenal Caro,435.0,4609,-34.2,-71.667
+06203,O'Higgins,Litueche,Cardenal Caro,619.0,8852,-34.119,-71.728
+06204,O'Higgins,Marchigüe,Cardenal Caro,660.0,8715,-34.4,-71.633
+06205,O'Higgins,Navidad,Cardenal Caro,300.0,8885,-33.95,-71.833
+06206,O'Higgins,Paredones,Cardenal Caro,562.0,7228,-34.661,-71.894
+06301,O'Higgins,San Fernando,Colchagua,2441.0,75585,-34.584,-70.987
+06302,O'Higgins,Chépica,Colchagua,503.0,15668,-34.733,-71.283
+06303,O'Higgins,Chimbarongo,Colchagua,498.0,37258,-34.708,-71.042
+06304,O'Higgins,Lolol,Colchagua,597.0,7791,-34.731,-71.636
+06305,O'Higgins,Nancagua,Colchagua,111.0,18723,-34.649,-71.203
+06306,O'Higgins,Palmilla,Colchagua,237.0,13060,-34.604,-71.358
+06307,O'Higgins,Peralillo,Colchagua,282.6,12493,-34.483,-71.483
+06308,O'Higgins,Placilla,Colchagua,146.9,9438,-34.633,-71.117
+06309,O'Higgins,Pumanque,Colchagua,441.0,4559,-34.605,-71.644
+06310,O'Higgins,Santa Cruz,Colchagua,419.5,41209,-34.631,-71.359
+07101,Maule,Talca,Talca,232.0,232131,-35.423,-71.657
+07102,Maule,Constitución,Talca,1344.0,47004,-35.339,-72.414
+07103,Maule,Curepto,Talca,1073.8,9519,-35.083,-72.017
+07104,Maule,Empedrado,Talca,565.0,3990,-35.591,-72.273
+07105,Maule,Maule,Talca,190.0,61081,-35.516,-71.572
+07106,Maule,Pelarco,Talca,332.0,9229,-35.378,-71.445
+07107,Maule,Pencahue,Talca,956.8,9181,-35.391,-71.8
+07108,Maule,Río Claro,Talca,431.0,14276,-35.217,-71.25
+07109,Maule,San Clemente,Talca,4504.0,47380,-35.534,-71.486
+07110,Maule,San Rafael,Talca,263.5,11230,-35.317,-71.533
+07201,Maule,Cauquenes,Cauquenes,2216.0,42798,-35.964,-72.317
+07202,Maule,Chanco,Cauquenes,530.0,9446,-35.729,-72.53
+07203,Maule,Pelluhue,Cauquenes,371.0,8578,-35.814,-72.574
+07301,Maule,Curicó,Curicó,1328.0,159968,-34.976,-71.224
+07302,Maule,Hualañé,Curicó,629.0,10775,-34.983,-71.817
+07303,Maule,Licantén,Curicó,273.0,6892,-34.983,-72.0
+07304,Maule,Molina,Curicó,1552.0,48949,-35.09,-71.279
+07305,Maule,Rauco,Curicó,309.0,11266,-34.929,-71.311
+07306,Maule,Romeral,Curicó,1597.0,17233,-34.967,-71.133
+07307,Maule,Sagrada Familia,Curicó,548.8,19427,-35.0,-71.383
+07308,Maule,Teno,Curicó,618.4,30113,-34.873,-71.162
+07309,Maule,Vichuquén,Curicó,426.0,4716,-34.823,-72.035
+07401,Maule,Linares,Linares,1466.0,96744,-35.85,-71.585
+07402,Maule,Colbún,Linares,2899.9,22637,-35.7,-71.417
+07403,Maule,Longaví,Linares,1454.0,33209,-35.966,-71.682
+07404,Maule,Parral,Linares,1638.0,45323,-36.147,-71.822
+07405,Maule,Retiro,Linares,827.0,22310,-36.046,-71.759
+07406,Maule,San Javier,Linares,1313.0,49559,-35.05,-71.467
+07407,Maule,Villa Alegre,Linares,190.0,17919,-35.665,-71.742
+07408,Maule,Yerbas Buenas,Linares,262.0,20035,-35.75,-71.583
+16101,Ñuble,Chillán,Diguillín,511.2,190382,-36.601,-72.109
+16102,Ñuble,Bulnes,Diguillín,425.4,23863,-36.739,-72.292
+16103,Ñuble,Chillán Viejo,Diguillín,291.8,32688,-36.633,-72.14
+16104,Ñuble,El Carmen,Diguillín,664.3,13186,-36.9,-72.033
+16105,Ñuble,Pemuco,Diguillín,562.7,8930,-36.978,-72.091
+16106,Ñuble,Pinto,Diguillín,1164.0,12502,-36.7,-71.9
+16107,Ñuble,Quillón,Diguillín,423.0,19165,-36.738,-72.469
+16108,Ñuble,San Ignacio,Diguillín,363.6,17405,-36.8,-72.033
+16109,Ñuble,Yungay,Diguillín,823.5,18680,-37.1044,-71.9308
+16201,Ñuble,Quirihue,Itata,589.0,11746,-36.281,-72.545
+16202,Ñuble,Cobquecura,Itata,570.3,5495,-36.133,-72.783
+16203,Ñuble,Coelemu,Itata,342.3,15895,-36.485,-72.694
+16204,Ñuble,Ninhue,Itata,401.2,5763,-36.401,-72.397
+16205,Ñuble,Portezuelo,Itata,282.3,5203,-36.533,-72.433
+16206,Ñuble,Ránquil,Itata,248.3,6508,-36.65,-72.55
+16207,Ñuble,Treguaco,Itata,313.1,6124,-36.429,-72.665
+16301,Ñuble,San Carlos,Punilla,874.0,55847,-36.422,-71.959
+16302,Ñuble,Coihueco,Punilla,1776.6,29766,-35.783,-72.433
+16303,Ñuble,Ñiquén,Punilla,493.1,12797,-36.287,-71.899
+16304,Ñuble,San Fabián,Punilla,1568.3,4245,-36.554,-71.549
+16305,Ñuble,San Nicolás,Punilla,490.5,15099,-36.883,-72.483
+08101,Biobío,Concepción,Concepción,221.6,230375,-36.815,-73.029
+08102,Biobío,Coronel,Concepción,279.4,123648,-36.982,-73.157
+08103,Biobío,Chiguayante,Concepción,71.5,85822,-36.909,-73.028
+08104,Biobío,Florida,Concepción,608.6,12958,-36.821,-72.662
+08105,Biobío,Hualqui,Concepción,530.5,25798,-36.967,-72.933
+08106,Biobío,Lota,Concepción,135.8,39980,-37.089,-73.155
+08107,Biobío,Penco,Concepción,107.6,48971,-36.742,-72.998
+08108,Biobío,San Pedro de La Paz,Concepción,112.5,150992,-36.864,-73.108
+08109,Biobío,Santa Juana,Concepción,731.2,14947,-37.1793,-72.9353
+08110,Biobío,Talcahuano,Concepción,92.3,147322,-36.736,-73.105
+08111,Biobío,Tomé,Concepción,494.5,56907,-36.624,-72.95
+08112,Biobío,Hualpén,Concepción,53.5,87731,-36.789,-73.11
+08201,Biobío,Lebu,Arauco,561.4,25247,-37.606,-73.643
+08202,Biobío,Arauco,Arauco,956.1,37173,-37.257,-73.284
+08203,Biobío,Cañete,Arauco,1089.2,34640,-37.8013,-73.3962
+08204,Biobío,Contulmo,Arauco,638.8,5905,-38.005,-73.225
+08205,Biobío,Curanilahue,Arauco,994.3,31119,-37.472,-73.348
+08206,Biobío,Los Álamos,Arauco,599.1,21950,-37.621,-73.456
+08207,Biobío,Tirúa,Arauco,624.4,10208,-38.339,-73.484
+08301,Biobío,Los Ángeles,Biobío,1748.2,219441,-36.944,-72.351
+08302,Biobío,Antuco,Biobío,1884.1,4373,-37.327,-71.678
+08303,Biobío,Cabrero,Biobío,639.8,31256,-37.039,-72.399
+08304,Biobío,Laja,Biobío,339.8,23706,-37.267,-72.7
+08305,Biobío,Mulchén,Biobío,1925.3,29036,-37.715,-72.239
+08306,Biobío,Nacimiento,Biobío,934.9,26140,-37.501,-72.676
+08307,Biobío,Negrete,Biobío,156.5,10723,-37.583,-72.517
+08308,Biobío,Quilaco,Biobío,1123.7,4440,-37.68,-72.007
+08309,Biobío,Quilleco,Biobío,1121.8,9700,-37.467,-71.967
+08310,Biobío,San Rosendo,Biobío,92.4,3575,-37.258,-72.716
+08311,Biobío,Santa Bárbara,Biobío,1254.9,14075,-37.663,-72.018
+08312,Biobío,Tucapel,Biobío,914.9,15729,-37.633,-73.333
+08313,Biobío,Yumbel,Biobío,727.0,23170,-37.096,-72.556
+08314,Biobío,Alto Biobío,Biobío,2124.6,6016,-38.05,-71.3167

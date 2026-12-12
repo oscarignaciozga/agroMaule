@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Ícono de un brote</title>
+  <g stroke="#245C45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 101V57"/>
+    <path d="M64 69C64 48 48 35 25 35c0 22 13 38 39 38Z" fill="#8BCB78"/>
+    <path d="M64 56c0-20 15-34 39-34 0 22-13 37-39 37Z" fill="#B7DF83"/>
+  </g>
+  <path d="M41 103h46" stroke="#D79A5B" stroke-width="7" stroke-linecap="round"/>
+</svg>

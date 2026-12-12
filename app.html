@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgroMaule · Pronóstico y calculadora</title>
+<link rel="icon" type="image/svg+xml" href="icono-brote.svg">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header>
+  <a class="volver" href="index.html">← Inicio</a>
+  <h1>AgroMaule</h1>
+  <p>¿Qué días conviene programar la faena? Pronóstico a 7 días e indicadores económicos para productores de O'Higgins, Maule, Ñuble y Biobío.</p>
+</header>
+
+<main>
+  <section class="controles">
+    <label>Región <select id="region" disabled></select></label>
+    <label>Comuna <select id="comuna" disabled></select></label>
+    <label id="campo-faena">Faena
+      <select id="faena">
+        <option value="pulverizacion">Pulverización (aplicación de agroquímicos)</option>
+        <option value="riego">Riego</option>
+        <option value="cosecha">Cosecha</option>
+      </select>
+    </label>
+    <button id="actualizar" type="button">Actualizar datos</button>
+  </section>
+
+  <p id="estado" class="estado" role="status">Cargando…</p>
+  <p id="ficha-comuna" class="nota"></p>
+
+  <nav class="pestanas" role="tablist">
+    <button type="button" role="tab" id="tab-monitor" aria-controls="panel-monitor" aria-selected="true">Pronóstico</button>
+    <button type="button" role="tab" id="tab-calculadora" aria-controls="panel-calculadora" aria-selected="false">Calculadora</button>
+  </nav>
+
+  <div id="panel-monitor" role="tabpanel" aria-labelledby="tab-monitor">
+
+  <section>
+    <h2>Condiciones actuales</h2>
+    <div id="actual" class="tarjetas"></div>
+  </section>
+
+  <section>
+    <h2>Recomendación a 7 días</h2>
+    <p id="criterio" class="nota"></p>
+    <p id="resumen" class="resumen"></p>
+    <p class="nota">Toca un día para ver las horas recomendadas.</p>
+    <div id="dias" class="dias"></div>
+    <div id="detalle" class="detalle" hidden></div>
+    <div class="tabla-scroll">
+      <table>
+        <thead><tr><th>Día</th><th>Mín °C</th><th>Máx °C</th><th>Lluvia mm</th><th>Prob. lluvia</th><th>Viento máx km/h</th><th>ET₀ mm</th></tr></thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Indicadores para costos e insumos</h2>
+    <p id="estado-ind" class="nota">Cargando…</p>
+    <div id="indicadores" class="tarjetas"></div>
+  </section>
+
+  </div>
+
+  <div id="panel-calculadora" role="tabpanel" aria-labelledby="tab-calculadora" hidden>
+    <p class="nota">Estimación para planificar. Todos los valores precargados son referenciales: reemplázalos por los de tu predio.</p>
+    <form id="calc" class="controles">
+      <label>Cultivo <select id="cultivo"></select></label>
+      <label>Superficie (ha) <input id="hectareas" type="number" min="0" step="0.1" value="5"></label>
+    </form>
+
+    <h2>Riego · próximos 7 días</h2>
+    <div class="controles">
+      <label>Sistema <select id="sistema"></select></label>
+      <label>Eficiencia (%) <input id="eficiencia" type="number" min="1" max="100" step="1"></label>
+      <label>Coeficiente de cultivo (Kc) <input id="kc" type="number" min="0" max="2" step="0.05"></label>
+    </div>
+    <div id="res-riego" class="tarjetas resultado"></div>
+    <p id="nota-riego" class="nota"></p>
+
+    <h2>Aplicación de producto químico</h2>
+    <div class="controles">
+      <label>Mojamiento (L de mezcla por ha) <input id="mojamiento" type="number" min="0" step="50"></label>
+      <label>Dosis según etiqueta <input id="dosis" type="number" min="0" step="0.01" placeholder="ej. la de la etiqueta"></label>
+      <label>Unidad de la dosis
+        <select id="unidad">
+          <option value="ha">L o kg por hectárea</option>
+          <option value="hl">cc o g por cada 100 L</option>
+        </select>
+      </label>
+      <label>Estanque del equipo (L) <input id="estanque" type="number" min="0" step="50" value="1000"></label>
+    </div>
+    <div id="res-quimico" class="tarjetas resultado"></div>
+    <p class="nota">La dosis y la carencia las define la etiqueta del producto registrado en el SAG. Usa siempre elementos de protección personal.</p>
+
+    <h2>Mano de obra estimada</h2>
+    <div class="controles">
+      <label>Hectáreas aplicadas por persona al día <input id="rend-aplicacion" type="number" min="0" step="0.5" value="8"></label>
+      <label>Producción esperada (t/ha) <input id="produccion" type="number" min="0" step="0.5"></label>
+      <label>Cosecha por persona al día (kg) <input id="rend-cosecha" type="number" min="0" step="10"></label>
+      <label>Valor de la jornada ($) <input id="jornada" type="number" min="0" step="1000" placeholder="opcional"></label>
+    </div>
+    <div id="res-mano" class="tarjetas resultado"></div>
+    <p id="nota-mano" class="nota"></p>
+  </div>
+
+  <section class="nota">
+    <h2>Fuentes y límites</h2>
+    <ul>
+      <li>Pronóstico: <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo.com</a> (CC BY 4.0), consultado al abrir la página.</li>
+      <li>Indicadores: <a href="https://mindicador.cl/" rel="noopener" target="_blank">mindicador.cl</a>, consultado al abrir la página.</li>
+      <li>Comunas y coordenadas: <a href="https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile" rel="noopener" target="_blank">Wikipedia</a> (CC BY-SA 4.0), extraídas por scraping el <span id="fecha-scraping">—</span>. <a href="data/comunas.csv" download>Descargar CSV</a>.</li>
+      <li>Coeficientes de cultivo (Kc, etapa media): tabla 12 de <a href="https://www.fao.org/4/x0490e/x0490e0b.htm" rel="noopener" target="_blank">FAO, Riego y Drenaje 56</a>. La eficiencia de riego, el mojamiento y los rendimientos de trabajo son valores de ejemplo editables.</li>
+      <li>Los umbrales son referenciales y no reemplazan al asesor técnico ni la etiqueta del producto. El pronóstico usa un punto por comuna y no capta microclimas.</li>
+    </ul>
+  </section>
+</main>
+<script src="app.js?v=3"></script>
+<script src="calculadora.js?v=3"></script>
+</body>
+</html>

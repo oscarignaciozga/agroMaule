@@ -1,4 +1,4 @@
-"""Extrae las comunas de la Región del Maule desde Wikipedia (CC BY-SA 4.0).
+"""Extrae las comunas de O'Higgins, Maule, Ñuble y Biobío desde Wikipedia (CC BY-SA 4.0).
 
 Una sola petición a una página pública. Uso:
     pip install requests beautifulsoup4
@@ -15,6 +15,12 @@ from bs4 import BeautifulSoup
 
 URL = "https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile"
 DATA = Path(__file__).resolve().parent.parent / "data"
+
+# Prefijo del código territorial (CUT) -> (nombre de la región, comunas esperadas)
+REGIONES = {"06": ("O'Higgins", 33), "07": ("Maule", 30), "16": ("Ñuble", 21), "08": ("Biobío", 33)}
+
+# Errores detectados en la tabla de origen y su corrección (fuente: artículo de la comuna en Wikipedia)
+CORRECCIONES = {"Alto Biobío": {"latitud": -38.05, "longitud": -71.3167}}
 
 
 def numero(texto):
@@ -43,11 +49,12 @@ def main():
     comunas = []
     for fila in soup.select("table.wikitable tr"):
         c = [x.get_text(" ", strip=True) for x in fila.find_all(["th", "td"])]
-        # El código CUT de la Región del Maule comienza con 07
-        if len(c) < 12 or not c[0].startswith("07"):
+        # Los dos primeros dígitos del código CUT identifican la región
+        if len(c) < 12 or c[0][:2] not in REGIONES:
             continue
         comunas.append({
             "codigo": c[0],
+            "region": REGIONES[c[0][:2]][0],
             "comuna": c[1],
             "provincia": c[3],
             "superficie_km2": numero(c[5]),
@@ -56,21 +63,26 @@ def main():
             "longitud": grados(c[11]),
         })
 
-    if len(comunas) != 30:
-        raise SystemExit(f"Se esperaban 30 comunas y se obtuvieron {len(comunas)}: revisar la página")
-
-    # Validación: las coordenadas deben caer dentro de la Región del Maule
     for x in comunas:
-        if not (-36.6 < x["latitud"] < -34.6 and -72.9 < x["longitud"] < -70.3):
+        x.update(CORRECCIONES.get(x["comuna"], {}))
+
+    for region, esperadas in REGIONES.values():
+        n = sum(x["region"] == region for x in comunas)
+        if n != esperadas:
+            raise SystemExit(f"{region}: se esperaban {esperadas} comunas y se obtuvieron {n}: revisar la página")
+
+    # Validación: las coordenadas deben caer dentro de las cuatro regiones
+    for x in comunas:
+        if not (-38.6 < x["latitud"] < -33.8 and -74.0 < x["longitud"] < -70.0):
             raise SystemExit(f"Coordenadas fuera de rango en {x['comuna']}: {x['latitud']}, {x['longitud']}")
 
     DATA.mkdir(exist_ok=True)
-    with open(DATA / "comunas_maule.csv", "w", newline="", encoding="utf-8") as f:
+    with open(DATA / "comunas.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=comunas[0].keys())
         w.writeheader()
         w.writerows(comunas)
     salida = {"fuente": URL, "licencia": "CC BY-SA 4.0", "extraido": date.today().isoformat(), "comunas": comunas}
-    (DATA / "comunas_maule.json").write_text(json.dumps(salida, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA / "comunas.json").write_text(json.dumps(salida, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{len(comunas)} comunas guardadas en {DATA}")
 
 

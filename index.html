@@ -3,67 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AgroMaule · Monitor de faenas agrícolas</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="AgroMaule: planifica riego, pulverización y cosecha con el pronóstico de tu comuna en O'Higgins, Maule, Ñuble y Biobío.">
+<title>AgroMaule · Planifica tus faenas agrícolas</title>
+<link rel="icon" type="image/svg+xml" href="icono-brote.svg">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-<body>
+<body class="portada">
 <header>
   <h1>AgroMaule</h1>
-  <p>¿Qué días conviene programar la faena? Pronóstico a 7 días e indicadores económicos para productores del Maule.</p>
+  <p>Decide qué día y a qué hora regar, pulverizar o cosechar, y cuánto vas a necesitar. Para productores de O'Higgins, Maule, Ñuble y Biobío.</p>
 </header>
 
 <main>
-  <section class="controles">
-    <label>Comuna <select id="comuna" disabled></select></label>
-    <label>Faena
-      <select id="faena">
-        <option value="pulverizacion">Pulverización (aplicación de agroquímicos)</option>
-        <option value="riego">Riego</option>
-        <option value="cosecha">Cosecha</option>
-      </select>
-    </label>
-    <button id="actualizar" type="button">Actualizar datos</button>
-  </section>
-
-  <p id="estado" class="estado" role="status">Cargando…</p>
-  <p id="ficha-comuna" class="nota"></p>
+  <nav class="acciones" aria-label="Herramientas">
+    <a class="accion" href="app.html#monitor">
+      <strong>Estimar riego, pulverización y cosecha →</strong>
+      <span>Semáforo a 7 días y horas recomendadas según el pronóstico de tu comuna.</span>
+    </a>
+    <a class="accion secundaria" href="app.html#calculadora">
+      <strong>Abrir la calculadora →</strong>
+      <span>Agua de riego, producto químico y mano de obra según hectáreas y cultivo.</span>
+    </a>
+  </nav>
 
   <section>
-    <h2>Condiciones actuales</h2>
-    <div id="actual" class="tarjetas"></div>
+    <h2>El problema</h2>
+    <p>Aplicar con viento o lluvia desperdicia producto y jornadas, y arriesga deriva hacia predios vecinos. Cosechar con lluvia daña la fruta. AgroMaule reúne el pronóstico y los cálculos en un solo lugar para apoyar esa decisión.</p>
   </section>
 
   <section>
-    <h2>Recomendación a 7 días</h2>
-    <p id="criterio" class="nota"></p>
-    <p id="resumen" class="resumen"></p>
-    <p class="nota">Toca un día para ver las horas recomendadas.</p>
-    <div id="dias" class="dias"></div>
-    <div id="detalle" class="detalle" hidden></div>
-    <div class="tabla-scroll">
-      <table>
-        <thead><tr><th>Día</th><th>Mín °C</th><th>Máx °C</th><th>Lluvia mm</th><th>Prob. lluvia</th><th>Viento máx km/h</th><th>ET₀ mm</th></tr></thead>
-        <tbody id="tabla"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section>
-    <h2>Indicadores para costos e insumos</h2>
-    <p id="estado-ind" class="nota">Cargando…</p>
-    <div id="indicadores" class="tarjetas"></div>
+    <h2>Cómo se usa</h2>
+    <ol class="pasos">
+      <li><strong>1. Elige tu zona</strong>Región y comuna, entre 117 comunas de cuatro regiones.</li>
+      <li><strong>2. Revisa los días</strong>Selecciona la faena y toca un día para ver sus horas aptas.</li>
+      <li><strong>3. Calcula recursos</strong>Ingresa cultivo y superficie para estimar agua, producto y jornadas.</li>
+    </ol>
   </section>
 
   <section class="nota">
-    <h2>Fuentes y límites</h2>
+    <h2>Datos y límites</h2>
     <ul>
-      <li>Pronóstico: <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo.com</a> (CC BY 4.0), consultado al abrir la página.</li>
-      <li>Indicadores: <a href="https://mindicador.cl/" rel="noopener" target="_blank">mindicador.cl</a>, consultado al abrir la página.</li>
-      <li>Comunas y coordenadas: <a href="https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile" rel="noopener" target="_blank">Wikipedia</a> (CC BY-SA 4.0), extraídas por scraping el <span id="fecha-scraping">—</span>. <a href="data/comunas_maule.csv" download>Descargar CSV</a>.</li>
-      <li>Los umbrales son referenciales y no reemplazan al asesor técnico ni la etiqueta del producto. El pronóstico usa un punto por comuna y no capta microclimas.</li>
+      <li>Pronóstico de <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo.com</a> (CC BY 4.0) e indicadores de <a href="https://mindicador.cl/" rel="noopener" target="_blank">mindicador.cl</a>.</li>
+      <li>Comunas y coordenadas de <a href="https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile" rel="noopener" target="_blank">Wikipedia</a> (CC BY-SA 4.0).</li>
+      <li>Los umbrales y rendimientos son referenciales y no reemplazan al asesor técnico ni la etiqueta del producto.</li>
     </ul>
+    <p>Prototipo académico · Inteligencia Artificial para la Gestión, MBA UTalca.</p>
   </section>
 </main>
-<script src="app.js"></script>
 </body>
 </html>
