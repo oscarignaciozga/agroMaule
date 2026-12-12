@@ -3,6 +3,7 @@
 const $ = (id) => document.getElementById(id);
 let comunas = [];
 let pronostico = null;
+let diaElegido = null; // fecha cuyo detalle horario está abierto
 let consulta = 0; // evita que una respuesta antigua pise a una nueva
 
 const nf = (v, d = 1) => v == null ? "s/d" : v.toLocaleString("es-CL", { maximumFractionDigits: d });
@@ -14,17 +15,52 @@ async function getJSON(url) {
   return r.json();
 }
 
-// Horas diurnas (07–20 h) aptas para pulverizar: viento, temperatura y lluvia bajo umbral
-function horasAptas(datos, fecha) {
-  const h = datos.hourly;
-  let n = 0;
+// Criterios por hora de cada faena: devuelven los motivos por los que una hora NO sirve
+const HORARIO = {
+  pulverizacion: {
+    desde: 7, hasta: 20,
+    nota: "Hora apta: viento < 15 km/h, temperatura < 28 °C, sin lluvia y probabilidad < 30 %.",
+    motivos: (x) => [x.viento >= 15 && "viento", x.temp >= 28 && "calor", (x.lluvia > 0 || x.prob >= 30) && "lluvia"],
+  },
+  riego: {
+    desde: 5, hasta: 22,
+    nota: "Hora apta para regar con menos pérdidas: temperatura < 22 °C, viento < 15 km/h y sin lluvia. Solo conviene si el día muestra déficit.",
+    motivos: (x) => [x.viento >= 15 && "viento", x.temp >= 22 && "evaporación", x.lluvia > 0 && "lluvia"],
+  },
+  cosecha: {
+    desde: 7, hasta: 20,
+    nota: "Hora apta: sin lluvia, probabilidad < 30 % y temperatura ≤ 30 °C.",
+    motivos: (x) => [(x.lluvia > 0 || x.prob >= 30) && "lluvia", x.temp > 30 && "calor"],
+  },
+};
+
+// Evalúa cada hora de una fecha; las horas ya transcurridas de hoy no se recomiendan
+function horasDelDia(clave, datos, fecha) {
+  const h = datos.hourly, regla = HORARIO[clave], ahora = datos.current.time.slice(0, 13);
+  const horas = [];
   h.time.forEach((t, i) => {
     const hora = Number(t.slice(11, 13));
-    if (t.startsWith(fecha) && hora >= 7 && hora <= 20 &&
-        h.wind_speed_10m[i] < 15 && h.temperature_2m[i] < 28 &&
-        h.precipitation[i] === 0 && h.precipitation_probability[i] < 30) n++;
+    if (!t.startsWith(fecha) || hora < regla.desde || hora > regla.hasta) return;
+    const x = { hora, temp: h.temperature_2m[i], viento: h.wind_speed_10m[i], lluvia: h.precipitation[i], prob: h.precipitation_probability[i] };
+    x.pasada = t.slice(0, 13) < ahora;
+    x.motivos = regla.motivos(x).filter(Boolean);
+    x.apta = !x.pasada && x.motivos.length === 0;
+    horas.push(x);
   });
-  return n;
+  return horas;
+}
+
+const reloj = (h) => String(h).padStart(2, "0") + ":00";
+
+// Une horas aptas consecutivas en tramos: [8, 9, 10] -> "08:00 a 11:00"
+function tramos(horas) {
+  const res = [];
+  horas.filter((x) => x.apta).forEach(({ hora }) => {
+    const u = res[res.length - 1];
+    if (u && u[1] === hora) u[1] = hora + 1;
+    else res.push([hora, hora + 1]);
+  });
+  return res.map(([a, b]) => `${reloj(a)} a ${reloj(b)}`);
 }
 
 const FAENAS = {
@@ -32,7 +68,7 @@ const FAENAS = {
     criterio: "Hora apta (07–20 h): viento < 15 km/h, temperatura < 28 °C, sin lluvia y probabilidad < 30 %. Verde: 6 horas o más; amarillo: 3 a 5; rojo: menos de 3.",
     favorable: "días favorables para pulverizar",
     evaluar(d, i, datos) {
-      const n = horasAptas(datos, d.time[i]);
+      const n = horasDelDia("pulverizacion", datos, d.time[i]).filter((x) => x.apta).length;
       return [n >= 6 ? "ok" : n >= 3 ? "medio" : "no", n + " h aptas"];
     },
   },
@@ -78,7 +114,8 @@ function pintar() {
   const res = d.time.map((_, i) => faena.evaluar(d, i, pronostico));
   $("criterio").textContent = faena.criterio;
   $("dias").innerHTML = res.map(([nivel, detalle], i) =>
-    `<div class="dia ${nivel}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small></div>`).join("");
+    `<button type="button" class="dia ${nivel}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small></button>`).join("");
+  pintarDetalle();
 
   const buenos = d.time.filter((_, i) => res[i][0] === "ok").map(fechaCorta);
   const alertas = [];
@@ -95,9 +132,27 @@ function pintar() {
     <td>${nf(d.wind_speed_10m_max[i])}</td><td>${nf(d.et0_fao_evapotranspiration[i])}</td></tr>`).join("");
 }
 
+function pintarDetalle() {
+  const caja = $("detalle");
+  if (!pronostico || !pronostico.daily.time.includes(diaElegido)) {
+    caja.hidden = true;
+    return;
+  }
+  const clave = $("faena").value, horas = horasDelDia(clave, pronostico, diaElegido), rangos = tramos(horas);
+  caja.hidden = false;
+  caja.innerHTML = `<h3>Horario recomendado · ${fechaCorta(diaElegido)}</h3>
+    <p class="resumen">${rangos.length ? rangos.join(" · ") : "No hay horas recomendadas este día."}</p>
+    <p class="nota">${HORARIO[clave].nota}</p>
+    <div class="horas">${horas.map((x) => `<div class="hora ${x.apta ? "ok" : x.pasada ? "pasada" : "no"}">
+      <strong>${reloj(x.hora)}</strong>${x.apta ? "✓ apta" : x.pasada ? "ya pasó" : "✗ " + x.motivos.join(", ")}
+      <small>${nf(x.temp)} °C · ${nf(x.viento)} km/h · ${nf(x.prob, 0)} %</small></div>`).join("")}</div>
+    <p class="nota">En cada hora: temperatura · viento · probabilidad de lluvia.</p>`;
+}
+
 function limpiar() {
   pronostico = null;
   ["actual", "dias", "tabla"].forEach((id) => $(id).innerHTML = "");
+  $("detalle").hidden = true;
   $("resumen").textContent = "";
 }
 
@@ -169,6 +224,14 @@ async function iniciar() {
 
 $("comuna").addEventListener("change", cargarClima);
 $("faena").addEventListener("change", pintar);
+$("dias").addEventListener("click", (ev) => {
+  const boton = ev.target.closest(".dia");
+  if (!boton) return;
+  diaElegido = boton.dataset.fecha === diaElegido ? null : boton.dataset.fecha;
+  pintar();
+  $("dias").querySelector(`[data-fecha="${boton.dataset.fecha}"]`).focus({ preventScroll: true });
+  if (diaElegido) $("detalle").scrollIntoView({ behavior: "smooth", block: "nearest" });
+});
 $("actualizar").addEventListener("click", () => {
   if (!comunas.length) return iniciar();
   cargarClima();

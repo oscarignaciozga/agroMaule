@@ -22,6 +22,15 @@ button:disabled { opacity:.5; cursor:wait; }
 .dias { display:grid; grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); gap:8px; margin-bottom:12px; }
 .dia { border-top:6px solid; font-size:.82rem; }
 .dia strong { display:block; font-size:.95rem; }
+button.dia { background:#fff; color:var(--texto); text-align:left; font-size:.82rem; border-width:6px 1px 1px; border-style:solid; border-right-color:var(--borde); border-bottom-color:var(--borde); border-left-color:var(--borde); }
+button.dia[aria-pressed="true"] { background:#e3efe6; box-shadow:0 0 0 2px var(--verde); }
+.detalle { background:#fff; border:1px solid var(--borde); border-radius:10px; padding:12px; margin-bottom:12px; }
+.detalle h3 { margin:0; font-size:1rem; }
+.horas { display:grid; grid-template-columns:repeat(auto-fill,minmax(115px,1fr)); gap:6px; }
+.hora { border:1px solid var(--borde); border-left:5px solid; border-radius:6px; padding:6px; font-size:.8rem; }
+.hora strong, .hora small { display:block; }
+.hora small { color:#526056; }
+.hora.ok { border-left-color:#2e8b57; background:#eef7f0; } .hora.no { border-left-color:#c0392b; } .hora.pasada { border-left-color:#aaa; opacity:.6; }
 .ok { border-top-color:#2e8b57; } .medio { border-top-color:#d99a00; } .no { border-top-color:#c0392b; }
 .tabla-scroll { overflow-x:auto; }
 table { width:100%; border-collapse:collapse; background:#fff; font-size:.85rem; }
