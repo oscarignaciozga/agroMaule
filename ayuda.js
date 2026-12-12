@@ -2,6 +2,10 @@
 
 // Explicaciones en lenguaje simple de los términos técnicos
 const GLOSARIO = {
+  semaforo: ["Semáforo", "Cada día se marca en verde (favorable), amarillo (precaución) o rojo (desfavorable) según el pronóstico."],
+  deriva: ["Deriva", "Parte del producto pulverizado que el viento arrastra fuera del cultivo, por ejemplo al predio vecino."],
+  aptas: ["Horas aptas", "Horas en que el viento, la temperatura y la lluvia pronosticados permiten hacer la labor."],
+  umbral: ["Umbral", "Valor límite que activa un color o una alerta, por ejemplo ráfagas de 50 km/h."],
   eficiencia: ["Eficiencia de riego", "De cada 100 litros que aplicas, cuántos aprovechan las plantas. El resto se pierde por evaporación, viento o escurrimiento. El goteo pierde menos que el surco."],
   kc: ["Coeficiente de cultivo (Kc)", "Indica cuánta agua usa tu cultivo comparado con un pasto de referencia. 1 es igual que el pasto; 1,2 es un 20 % más."],
   eto: ["ET₀ (evapotranspiración de referencia)", "Agua que en un día se evapora del suelo y transpira un pasto bien regado. Mientras más calor, sol y viento, más alta."],
