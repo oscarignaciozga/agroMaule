@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Mano de obra agrícola</title>
+  <g stroke="#245C45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="33" r="17" fill="#F4D7AF" stroke="#A85C25"/>
+    <path d="M33 105v-9c0-18 13-32 31-32s31 14 31 32v9H33Z" fill="#DCEBCF"/>
+    <path d="M43 75 31 89M85 75l12 14"/>
+    <path d="M20 107h88" stroke="#A85C25"/>
+  </g>
+  <path d="M49 30c2-10 28-10 30 0" stroke="#A85C25" stroke-width="6" stroke-linecap="round"/>
+  <path d="M59 86h10M64 82v22" stroke="#72A96B" stroke-width="5" stroke-linecap="round"/>
+</svg>

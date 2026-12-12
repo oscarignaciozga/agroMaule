@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Riego</title>
+  <g stroke="#245C45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 17C53 34 37 51 37 70a27 27 0 0 0 54 0c0-19-16-36-27-53Z" fill="#BFEAF8" stroke="#398CB5"/>
+    <path d="M50 73c1 8 6 13 14 15" stroke="#398CB5"/>
+  </g>
+  <path d="M29 108h70" stroke="#6BA8C7" stroke-width="6" stroke-linecap="round"/>
+  <path d="m40 101-5 7 5 7M88 101l5 7-5 7" stroke="#6BA8C7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
