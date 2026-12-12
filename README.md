@@ -12,3 +12,4 @@ de **qué días programar pulverización, riego o cosecha** en las comunas de O'
 - Alertas de granizo (estimado), escarcha, viento fuerte, lluvia y calor excesivo (íconos en `iconos/`): `alertas.js`.
 - Íconos «?» con explicaciones en lenguaje simple: `ayuda.js`.
 - Fondo ilustrado del banner: `banner-agromaule-fondo.svg`.
+- Animaciones: `efectos.js` con [ScrollReveal](https://scrollrevealjs.org/) 4.0.9 (GPL-3.0; el uso comercial requiere licencia).

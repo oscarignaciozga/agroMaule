@@ -94,3 +94,20 @@ header h1, header p, header .volver { text-shadow:0 1px 3px rgba(0,0,0,.55); }
 .portada header { min-height:260px; }
 
 .lema { font-weight:700; }
+
+/* Detalles de movimiento; se omiten si el equipo pide reducir animaciones */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior:smooth; }
+  .accion, .pasos li, .tarjeta, button.dia, .alerta, button { transition:translate .2s ease, box-shadow .2s ease, filter .2s ease, background-color .2s ease; }
+  .accion:hover, .accion:focus-visible { translate:0 -4px; box-shadow:0 12px 26px rgba(23,63,53,.2); }
+  .pasos li:hover, .tarjeta:hover, button.dia:hover, .alerta:hover { translate:0 -3px; box-shadow:0 8px 18px rgba(23,63,53,.13); }
+  header { overflow:hidden; }
+  header::before { animation:paisaje 18s ease-out both; }
+  .alerta { animation:aparecer .5s ease both; }
+  .alerta:nth-child(2) { animation-delay:.08s; }
+  .alerta:nth-child(3) { animation-delay:.16s; }
+  .alerta:nth-child(n+4) { animation-delay:.24s; }
+  [role="tabpanel"], #detalle { animation:aparecer .35s ease both; }
+}
+@keyframes paisaje { from { transform:scale(1.08); } to { transform:scale(1); } }
+@keyframes aparecer { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
