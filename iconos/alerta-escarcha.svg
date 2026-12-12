@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Alerta de escarcha</title>
+  <g stroke="#4EADD8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 23v70M34 40l60 36M94 40 34 76"/>
+    <path d="m64 23-9 10m9-10 9 10M64 93l-9-10m9 10 9-10M34 40l13 1m-13-1 5 12M94 40l-13 1m13-1-5 12M34 76l5-12m-5 12 13-1M94 76l-5-12m5 12-13-1"/>
+  </g>
+  <circle cx="64" cy="58" r="5" fill="#BFEAF8"/>
+  <path d="M28 108h72" stroke="#8ED7F1" stroke-width="7" stroke-linecap="round"/>
+</svg>

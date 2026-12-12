@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Alerta de granizo</title>
+  <path d="M28 66a19 19 0 0 1 4-38 30 30 0 0 1 57 7 17 17 0 0 1 5 33H28Z" fill="#E3E9ED" stroke="#536574" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#8ED2F1" stroke="#398CB5" stroke-width="3">
+    <circle cx="43" cy="88" r="7"/>
+    <circle cx="64" cy="94" r="8"/>
+    <circle cx="85" cy="88" r="7"/>
+  </g>
+</svg>

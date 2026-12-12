@@ -77,3 +77,9 @@ summary { cursor:pointer; margin-top:8px; }
 .ayuda:hover, .ayuda:focus-visible { background:var(--verde); color:#fff; }
 #globo { position:fixed; z-index:10; width:min(260px, calc(100vw - 16px)); background:var(--texto); color:#fff; border-radius:8px; padding:10px 12px; font-size:.82rem; font-weight:400; text-align:left; pointer-events:none; box-shadow:0 4px 14px rgba(0,0,0,.2); }
 #globo strong { display:block; margin-bottom:3px; }
+
+.icono { object-fit:contain; }
+.alerta > .icono { width:48px; height:48px; }
+.aviso .icono { width:28px; height:28px; border-radius:6px; }
+.aviso.grave .icono { background:#fdeeec; box-shadow:0 0 0 2px #c0392b; }
+li .icono { width:22px; height:22px; }

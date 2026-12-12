@@ -119,11 +119,8 @@ function pintar() {
   pintarDetalle();
 
   const buenos = d.time.filter((_, i) => res[i][0] === "ok").map(fechaCorta);
-  const alertas = [];
-  const calor = d.time.filter((_, i) => d.temperature_2m_max[i] >= 32).map(fechaCorta);
-  if (calor.length) alertas.push("Calor extremo (máx ≥ 32 °C): " + calor.join(", ") + ".");
   $("resumen").textContent =
-    `${buenos.length} de 7 ${faena.favorable}${buenos.length ? ": " + buenos.join(", ") : ""}. ${alertas.join(" ")}`;
+    `${buenos.length} de 7 ${faena.favorable}${buenos.length ? ": " + buenos.join(", ") : ""}.`;
 
   $("tabla").innerHTML = d.time.map((t, i) => `<tr><td>${fechaCorta(t)}</td>
     <td>${nf(d.temperature_2m_min[i])}</td><td>${nf(d.temperature_2m_max[i])}</td>

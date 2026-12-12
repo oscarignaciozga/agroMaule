@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Alerta de calor excesivo</title>
+  <g stroke="#A85C25" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="43" r="21" fill="#FFD477"/>
+    <path d="M64 10v7M64 69v7M31 43h7M90 43h7M41 20l5 5M82 61l5 5M87 20l-5 5M46 61l-5 5"/>
+    <path d="M37 88c-7 7 7 12 0 20s7 12 0 20" stroke="#E28A35"/>
+    <path d="M64 88c-7 7 7 12 0 20s7 12 0 20" stroke="#E28A35"/>
+    <path d="M91 88c-7 7 7 12 0 20s7 12 0 20" stroke="#E28A35"/>
+  </g>
+</svg>

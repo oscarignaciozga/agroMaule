@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Alerta de lluvia excesiva</title>
+  <path d="M27 54a18 18 0 0 1 5-36 29 29 0 0 1 55 7 16 16 0 0 1 4 31H27Z" fill="#E3E9ED" stroke="#536574" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#4EADD8" stroke-width="7" stroke-linecap="round">
+    <path d="m40 69-8 19M64 69l-8 19M88 69l-8 19"/>
+    <path d="M19 104c9-7 18 7 27 0s18 7 27 0 18 7 27 0 9 4 12 3"/>
+  </g>
+</svg>

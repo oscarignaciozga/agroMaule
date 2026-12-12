@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Alerta de vientos tempestuosos</title>
+  <g stroke="#287FAE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 40h55c13 0 18-15 8-22-7-5-16-1-18 6"/>
+    <path d="M16 64h91c13 0 17 17 6 24-8 5-18 0-19-8"/>
+    <path d="M27 88h39c12 0 16 14 7 21-7 5-15 1-16-5"/>
+  </g>
+  <path d="M21 51h40M49 76h47M29 99h28" stroke="#81CBEA" stroke-width="4" stroke-linecap="round"/>
+</svg>
