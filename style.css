@@ -109,5 +109,23 @@ header h1, header p, header .volver { text-shadow:0 1px 3px rgba(0,0,0,.55); }
   .alerta:nth-child(n+4) { animation-delay:.24s; }
   [role="tabpanel"], #detalle { animation:aparecer .35s ease both; }
 }
+/* Entrada de la portada al cargar; no depende del desplazamiento, así que nada vuelve a ocultarse */
+@media (prefers-reduced-motion: no-preference) {
+  .portada header > *, .accion, .portada main > section { animation:entrar .8s ease backwards; }
+  .accion:nth-child(1) { animation-delay:.2s; }
+  .accion:nth-child(2) { animation-delay:.4s; }
+  .portada main > section:nth-of-type(1) { animation-delay:.6s; }
+  .portada main > section:nth-of-type(2) { animation-delay:.8s; }
+  .portada main > section:nth-of-type(3) { animation-delay:1s; }
+}
+@keyframes entrar { from { opacity:0; transform:translateY(40px); } }
 @keyframes paisaje { from { transform:scale(1.08); } to { transform:scale(1); } }
 @keyframes aparecer { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+
+/* Separación entre pronóstico (semana 1) y tendencia (semana 2) */
+.semana { grid-column:1 / -1; background:#e3efe6; border:2px solid var(--verde); border-radius:10px; padding:10px 14px; font-size:.86rem; }
+.semana.tendencia { background:#fff; border-style:dashed; margin-top:10px; }
+.semana h3 { margin:0; font-size:1rem; display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.semana p { margin:4px 0 0; }
+.muestra { display:inline-block; width:46px; border-top:6px solid var(--verde); }
+.tendencia .muestra { border-top-style:dashed; }

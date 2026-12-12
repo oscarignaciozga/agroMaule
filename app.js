@@ -101,6 +101,12 @@ function tarjeta(titulo, valor, detalle = "") {
   return `<div class="tarjeta"><small>${titulo}</small><b>${valor}</b><small>${detalle}</small></div>`;
 }
 
+const SEMANA_1 = `<div class="semana"><h3>Días 1 a 7 · Pronóstico <span class="muestra"></span></h3>
+  <p><b>Línea continua.</b> Sirve para programar la faena. Mientras más cercano el día, más confiable: revísalo de nuevo antes de salir a terreno.</p></div>`;
+const SEMANA_2 = `<div class="semana tendencia"><h3>Días 8 a 14 · Solo tendencia <span class="muestra"></span></h3>
+  <p><b>Línea punteada. ¿Por qué?</b> A más de una semana, pequeñas diferencias en la atmósfera crecen y el pronóstico puede cambiar mucho de un día a otro.</p>
+  <p><b>Qué implica:</b> úsalo para anticiparte (revisar insumos, equipos y disponibilidad de personal), pero no para fijar la fecha, contratar cuadrillas ni decidir una aplicación. Un día verde hoy puede aparecer rojo cuando se acerque.</p></div>`;
+
 function pintar() {
   if (!pronostico) return;
   const clave = $("faena").value, faena = FAENAS[clave], d = pronostico.daily, c = pronostico.current;
@@ -115,6 +121,7 @@ function pintar() {
   const res = d.time.map((_, i) => faena.evaluar(d, i, pronostico));
   $("criterio").innerHTML = faena.criterio.replace("Déficit diario", "Déficit diario " + ayuda("deficit")).replace("ET₀", "ET₀ " + ayuda("eto"));
   $("dias").innerHTML = res.map(([nivel, detalle], i) =>
+    (i === 0 ? SEMANA_1 : i === 7 ? SEMANA_2 : "") +
     `<button type="button" class="dia ${nivel}${i >= 7 ? " lejano" : ""}" data-fecha="${d.time[i]}" aria-pressed="${d.time[i] === diaElegido}"><strong>${fechaCorta(d.time[i])}</strong>${etiquetas[nivel]}<br><small>${detalle}</small><span class="avisos">${iconosDia(pronostico, d.time[i])}</span></button>`).join("");
   pintarDetalle();
 
