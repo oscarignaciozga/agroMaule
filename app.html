@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AgroVentana · Pronóstico y calculadora</title>
 <link rel="icon" type="image/svg+xml" href="icono-brote.svg">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <header>
@@ -75,6 +75,13 @@
       <label>Superficie (ha) <input id="hectareas" type="number" min="0" step="0.1" value="5"></label>
     </form>
 
+    <div class="selector-calculo" role="group" aria-label="Elige qué calcular">
+      <button type="button" data-calculo="riego" aria-pressed="true" aria-controls="calculo-riego"><img src="iconos/icono-riego.svg" alt="">Riego</button>
+      <button type="button" data-calculo="quimico" aria-pressed="false" aria-controls="calculo-quimico"><img src="iconos/icono-agroquimico.svg" alt="">Agroquímico</button>
+      <button type="button" data-calculo="mano" aria-pressed="false" aria-controls="calculo-mano"><img src="iconos/icono-mano-de-obra.svg" alt="">Mano de obra</button>
+    </div>
+
+    <div id="calculo-riego">
     <h2>Riego · próximos 7 días</h2>
     <div class="controles">
       <label>Sistema <select id="sistema"></select></label>
@@ -83,7 +90,9 @@
     </div>
     <div id="res-riego" class="tarjetas resultado"></div>
     <p id="nota-riego" class="nota"></p>
+    </div>
 
+    <div id="calculo-quimico" hidden>
     <h2>Aplicación de producto químico</h2>
     <div class="controles">
       <label><span>Mojamiento (L de mezcla por ha) <span data-termino="mojamiento"></span></span> <input id="mojamiento" type="number" min="0" step="50"></label>
@@ -98,7 +107,9 @@
     </div>
     <div id="res-quimico" class="tarjetas resultado"></div>
     <p class="nota">La dosis y la carencia las define la etiqueta del producto registrado en el SAG. Usa siempre elementos de protección personal.</p>
+    </div>
 
+    <div id="calculo-mano" hidden>
     <h2>Mano de obra estimada</h2>
     <div class="controles">
       <label>Hectáreas aplicadas por persona al día <input id="rend-aplicacion" type="number" min="0" step="0.5" value="8"></label>
@@ -108,6 +119,7 @@
     </div>
     <div id="res-mano" class="tarjetas resultado"></div>
     <p id="nota-mano" class="nota"></p>
+    </div>
   </div>
 
   <section class="nota">
@@ -124,6 +136,6 @@
 <script src="ayuda.js?v=11"></script>
 <script src="app.js?v=16"></script>
 <script src="alertas.js?v=7"></script>
-<script src="calculadora.js?v=7"></script>
+<script src="calculadora.js?v=17"></script>
 </body>
 </html>

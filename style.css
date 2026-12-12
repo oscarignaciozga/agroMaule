@@ -129,3 +129,9 @@ header h1, header p, header .volver { text-shadow:0 1px 3px rgba(0,0,0,.55); }
 .semana p { margin:4px 0 0; }
 .muestra { display:inline-block; width:46px; border-top:6px solid var(--verde); }
 .tendencia .muestra { border-top-style:dashed; }
+
+/* Botones para elegir el cálculo */
+.selector-calculo { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:16px 0 4px; }
+.selector-calculo button { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; background:#fff; color:var(--texto); border:2px solid var(--borde); border-radius:12px; padding:12px 6px; font-size:.9rem; font-weight:700; text-align:center; cursor:pointer; }
+.selector-calculo button[aria-pressed="true"] { border-color:var(--verde); background:#e3efe6; box-shadow:0 0 0 2px var(--verde); }
+.selector-calculo img { width:52px; height:52px; }

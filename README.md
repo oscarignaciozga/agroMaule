@@ -13,3 +13,4 @@ de **qué días programar pulverización, riego o cosecha** en las comunas de O'
 - Íconos «?» con explicaciones en lenguaje simple: `ayuda.js`.
 - Fondo ilustrado del banner: `banner-agromaule-fondo.svg`.
 - Animaciones: solo CSS, sin librerías (`style.css`).
+- Calculadora con un botón por cálculo (riego, agroquímico, mano de obra); íconos en `iconos/`.

@@ -109,6 +109,14 @@ $("cultivo").addEventListener("change", () => { cargarCultivo(); calcular(); });
 $("sistema").addEventListener("change", () => { $("eficiencia").value = SISTEMAS[$("sistema").value]; calcular(); });
 $("panel-calculadora").addEventListener("input", calcular);
 $("calc").addEventListener("submit", (ev) => ev.preventDefault());
+
+// Solo se muestran los campos y resultados del cálculo elegido
+document.querySelectorAll("[data-calculo]").forEach((boton) => boton.addEventListener("click", () => {
+  document.querySelectorAll("[data-calculo]").forEach((b) => {
+    b.setAttribute("aria-pressed", b === boton);
+    $("calculo-" + b.dataset.calculo).hidden = b !== boton;
+  });
+}));
 // La dirección (app.html#calculadora) decide qué pestaña se abre, para poder enlazarla desde la portada
 const pestanaDeLaDireccion = () => location.hash === "#calculadora" ? "calculadora" : "monitor";
 ["monitor", "calculadora"].forEach((n) => $("tab-" + n).addEventListener("click", () => {
