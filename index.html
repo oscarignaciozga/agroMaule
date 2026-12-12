@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgroMaule · Monitor de faenas agrícolas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>AgroMaule</h1>
+  <p>¿Qué días conviene programar la faena? Pronóstico a 7 días e indicadores económicos para productores del Maule.</p>
+</header>
+
+<main>
+  <section class="controles">
+    <label>Comuna <select id="comuna" disabled></select></label>
+    <label>Faena
+      <select id="faena">
+        <option value="pulverizacion">Pulverización (aplicación de agroquímicos)</option>
+        <option value="riego">Riego</option>
+        <option value="cosecha">Cosecha</option>
+      </select>
+    </label>
+    <button id="actualizar" type="button">Actualizar datos</button>
+  </section>
+
+  <p id="estado" class="estado" role="status">Cargando…</p>
+  <p id="ficha-comuna" class="nota"></p>
+
+  <section>
+    <h2>Condiciones actuales</h2>
+    <div id="actual" class="tarjetas"></div>
+  </section>
+
+  <section>
+    <h2>Recomendación a 7 días</h2>
+    <p id="criterio" class="nota"></p>
+    <p id="resumen" class="resumen"></p>
+    <div id="dias" class="dias"></div>
+    <div class="tabla-scroll">
+      <table>
+        <thead><tr><th>Día</th><th>Mín °C</th><th>Máx °C</th><th>Lluvia mm</th><th>Prob. lluvia</th><th>Viento máx km/h</th><th>ET₀ mm</th></tr></thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Indicadores para costos e insumos</h2>
+    <p id="estado-ind" class="nota">Cargando…</p>
+    <div id="indicadores" class="tarjetas"></div>
+  </section>
+
+  <section class="nota">
+    <h2>Fuentes y límites</h2>
+    <ul>
+      <li>Pronóstico: <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo.com</a> (CC BY 4.0), consultado al abrir la página.</li>
+      <li>Indicadores: <a href="https://mindicador.cl/" rel="noopener" target="_blank">mindicador.cl</a>, consultado al abrir la página.</li>
+      <li>Comunas y coordenadas: <a href="https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile" rel="noopener" target="_blank">Wikipedia</a> (CC BY-SA 4.0), extraídas por scraping el <span id="fecha-scraping">—</span>. <a href="data/comunas_maule.csv" download>Descargar CSV</a>.</li>
+      <li>Los umbrales son referenciales y no reemplazan al asesor técnico ni la etiqueta del producto. El pronóstico usa un punto por comuna y no capta microclimas.</li>
+    </ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

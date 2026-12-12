@@ -1,0 +1,277 @@
+{
+  "fuente": "https://es.wikipedia.org/wiki/Anexo:Comunas_de_Chile",
+  "licencia": "CC BY-SA 4.0",
+  "extraido": "2026-12-12",
+  "comunas": [
+    {
+      "codigo": "07101",
+      "comuna": "Talca",
+      "provincia": "Talca",
+      "superficie_km2": 232.0,
+      "poblacion_2024": 232131,
+      "latitud": -35.423,
+      "longitud": -71.657
+    },
+    {
+      "codigo": "07102",
+      "comuna": "Constitución",
+      "provincia": "Talca",
+      "superficie_km2": 1344.0,
+      "poblacion_2024": 47004,
+      "latitud": -35.339,
+      "longitud": -72.414
+    },
+    {
+      "codigo": "07103",
+      "comuna": "Curepto",
+      "provincia": "Talca",
+      "superficie_km2": 1073.8,
+      "poblacion_2024": 9519,
+      "latitud": -35.083,
+      "longitud": -72.017
+    },
+    {
+      "codigo": "07104",
+      "comuna": "Empedrado",
+      "provincia": "Talca",
+      "superficie_km2": 565.0,
+      "poblacion_2024": 3990,
+      "latitud": -35.591,
+      "longitud": -72.273
+    },
+    {
+      "codigo": "07105",
+      "comuna": "Maule",
+      "provincia": "Talca",
+      "superficie_km2": 190.0,
+      "poblacion_2024": 61081,
+      "latitud": -35.516,
+      "longitud": -71.572
+    },
+    {
+      "codigo": "07106",
+      "comuna": "Pelarco",
+      "provincia": "Talca",
+      "superficie_km2": 332.0,
+      "poblacion_2024": 9229,
+      "latitud": -35.378,
+      "longitud": -71.445
+    },
+    {
+      "codigo": "07107",
+      "comuna": "Pencahue",
+      "provincia": "Talca",
+      "superficie_km2": 956.8,
+      "poblacion_2024": 9181,
+      "latitud": -35.391,
+      "longitud": -71.8
+    },
+    {
+      "codigo": "07108",
+      "comuna": "Río Claro",
+      "provincia": "Talca",
+      "superficie_km2": 431.0,
+      "poblacion_2024": 14276,
+      "latitud": -35.217,
+      "longitud": -71.25
+    },
+    {
+      "codigo": "07109",
+      "comuna": "San Clemente",
+      "provincia": "Talca",
+      "superficie_km2": 4504.0,
+      "poblacion_2024": 47380,
+      "latitud": -35.534,
+      "longitud": -71.486
+    },
+    {
+      "codigo": "07110",
+      "comuna": "San Rafael",
+      "provincia": "Talca",
+      "superficie_km2": 263.5,
+      "poblacion_2024": 11230,
+      "latitud": -35.317,
+      "longitud": -71.533
+    },
+    {
+      "codigo": "07201",
+      "comuna": "Cauquenes",
+      "provincia": "Cauquenes",
+      "superficie_km2": 2216.0,
+      "poblacion_2024": 42798,
+      "latitud": -35.964,
+      "longitud": -72.317
+    },
+    {
+      "codigo": "07202",
+      "comuna": "Chanco",
+      "provincia": "Cauquenes",
+      "superficie_km2": 530.0,
+      "poblacion_2024": 9446,
+      "latitud": -35.729,
+      "longitud": -72.53
+    },
+    {
+      "codigo": "07203",
+      "comuna": "Pelluhue",
+      "provincia": "Cauquenes",
+      "superficie_km2": 371.0,
+      "poblacion_2024": 8578,
+      "latitud": -35.814,
+      "longitud": -72.574
+    },
+    {
+      "codigo": "07301",
+      "comuna": "Curicó",
+      "provincia": "Curicó",
+      "superficie_km2": 1328.0,
+      "poblacion_2024": 159968,
+      "latitud": -34.976,
+      "longitud": -71.224
+    },
+    {
+      "codigo": "07302",
+      "comuna": "Hualañé",
+      "provincia": "Curicó",
+      "superficie_km2": 629.0,
+      "poblacion_2024": 10775,
+      "latitud": -34.983,
+      "longitud": -71.817
+    },
+    {
+      "codigo": "07303",
+      "comuna": "Licantén",
+      "provincia": "Curicó",
+      "superficie_km2": 273.0,
+      "poblacion_2024": 6892,
+      "latitud": -34.983,
+      "longitud": -72.0
+    },
+    {
+      "codigo": "07304",
+      "comuna": "Molina",
+      "provincia": "Curicó",
+      "superficie_km2": 1552.0,
+      "poblacion_2024": 48949,
+      "latitud": -35.09,
+      "longitud": -71.279
+    },
+    {
+      "codigo": "07305",
+      "comuna": "Rauco",
+      "provincia": "Curicó",
+      "superficie_km2": 309.0,
+      "poblacion_2024": 11266,
+      "latitud": -34.929,
+      "longitud": -71.311
+    },
+    {
+      "codigo": "07306",
+      "comuna": "Romeral",
+      "provincia": "Curicó",
+      "superficie_km2": 1597.0,
+      "poblacion_2024": 17233,
+      "latitud": -34.967,
+      "longitud": -71.133
+    },
+    {
+      "codigo": "07307",
+      "comuna": "Sagrada Familia",
+      "provincia": "Curicó",
+      "superficie_km2": 548.8,
+      "poblacion_2024": 19427,
+      "latitud": -35.0,
+      "longitud": -71.383
+    },
+    {
+      "codigo": "07308",
+      "comuna": "Teno",
+      "provincia": "Curicó",
+      "superficie_km2": 618.4,
+      "poblacion_2024": 30113,
+      "latitud": -34.873,
+      "longitud": -71.162
+    },
+    {
+      "codigo": "07309",
+      "comuna": "Vichuquén",
+      "provincia": "Curicó",
+      "superficie_km2": 426.0,
+      "poblacion_2024": 4716,
+      "latitud": -34.823,
+      "longitud": -72.035
+    },
+    {
+      "codigo": "07401",
+      "comuna": "Linares",
+      "provincia": "Linares",
+      "superficie_km2": 1466.0,
+      "poblacion_2024": 96744,
+      "latitud": -35.85,
+      "longitud": -71.585
+    },
+    {
+      "codigo": "07402",
+      "comuna": "Colbún",
+      "provincia": "Linares",
+      "superficie_km2": 2899.9,
+      "poblacion_2024": 22637,
+      "latitud": -35.7,
+      "longitud": -71.417
+    },
+    {
+      "codigo": "07403",
+      "comuna": "Longaví",
+      "provincia": "Linares",
+      "superficie_km2": 1454.0,
+      "poblacion_2024": 33209,
+      "latitud": -35.966,
+      "longitud": -71.682
+    },
+    {
+      "codigo": "07404",
+      "comuna": "Parral",
+      "provincia": "Linares",
+      "superficie_km2": 1638.0,
+      "poblacion_2024": 45323,
+      "latitud": -36.147,
+      "longitud": -71.822
+    },
+    {
+      "codigo": "07405",
+      "comuna": "Retiro",
+      "provincia": "Linares",
+      "superficie_km2": 827.0,
+      "poblacion_2024": 22310,
+      "latitud": -36.046,
+      "longitud": -71.759
+    },
+    {
+      "codigo": "07406",
+      "comuna": "San Javier",
+      "provincia": "Linares",
+      "superficie_km2": 1313.0,
+      "poblacion_2024": 49559,
+      "latitud": -35.05,
+      "longitud": -71.467
+    },
+    {
+      "codigo": "07407",
+      "comuna": "Villa Alegre",
+      "provincia": "Linares",
+      "superficie_km2": 190.0,
+      "poblacion_2024": 17919,
+      "latitud": -35.665,
+      "longitud": -71.742
+    },
+    {
+      "codigo": "07408",
+      "comuna": "Yerbas Buenas",
+      "provincia": "Linares",
+      "superficie_km2": 262.0,
+      "poblacion_2024": 20035,
+      "latitud": -35.75,
+      "longitud": -71.583
+    }
+  ]
+}
